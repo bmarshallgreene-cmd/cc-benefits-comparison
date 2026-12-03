@@ -1,0 +1,1357 @@
+order,pos,position,tier,group,district,yosemite,title,salary,benefits
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Chabot-Las Positas CCD,no,Chancellor,396282,56612
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Coast CCD,no,Chancellor,377000,21400
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Contra Costa CCD,no,Chancellor,394380,53227
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Foothill-De Anza CCD,no,Chancellor,530550,167218
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Grossmont-Cuyamaca CCD,no,Chancellor,331056,18425
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Kern CCD,no,Chancellor,392086,34108
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Los Angeles CCD,no,Chancellor-A0023,440000,50746
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Los Rios CCD,no,Chancellor,392200,17652
+1,chancellor,Chancellor / CEO,Executive,Multi-college,North Orange County CCD,no,Chancellor,410269,33454
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Peralta CCD,no,Chancellor,406860,56040
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Rancho Santiago CCD,no,Chancellor,468525,47276
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Riverside CCD,no,Chancellor,431254,38936
+1,chancellor,Chancellor / CEO,Executive,Multi-college,San Bernardino CCD,no,Chancellor,471006,18979
+1,chancellor,Chancellor / CEO,Executive,Multi-college,San Diego CCD,no,Chancellor,359288,24961
+1,chancellor,Chancellor / CEO,Executive,Multi-college,San Jose/ Evergreen CCD,no,Chancellor,463944,55141
+1,chancellor,Chancellor / CEO,Executive,Multi-college,San Mateo County CCD,no,Chancellor,404250,29661
+1,chancellor,Chancellor / CEO,Executive,Multi-college,South Orange County CCD,no,Chancellor,415623,31225
+1,chancellor,Chancellor / CEO,Executive,Multi-college,State Center CCD,no,Chancellor,384100,21102
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Ventura County CCD,no,Chancellor,372341,33243
+1,chancellor,Chancellor / CEO,Executive,Multi-college,West Hills CCD,no,Chancellor,309060,21971
+1,chancellor,Chancellor / CEO,Executive,Multi-college,West Valley-Mission CCD,no,Chancellor,394472,30240
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Yosemite CCD,yes,Chancellor,332475,29199
+1,chancellor,Chancellor / CEO,Executive,Multi-college,Yuba CCD,no,Chancellor,279426,28785
+1,chancellor,Chancellor / CEO,Executive,Single-college,Allan Hancock College,no,Superintendent/ President,323768,9871
+1,chancellor,Chancellor / CEO,Executive,Single-college,Antelope Valley College,no,Superintendent/ President,311692,17500
+1,chancellor,Chancellor / CEO,Executive,Single-college,Barstow Community College,no,Superintendent-President,250000,20500
+1,chancellor,Chancellor / CEO,Executive,Single-college,Butte College,no,President/Superintendent,298164,22905
+1,chancellor,Chancellor / CEO,Executive,Single-college,Cabrillo College,no,Superintendent/ President CEO,337813,43713
+1,chancellor,Chancellor / CEO,Executive,Single-college,Cerritos College,no,President/ Superintendent,374346,34500
+1,chancellor,Chancellor / CEO,Executive,Single-college,Chaffey College,no,Superintendent/ President,496285,31527
+1,chancellor,Chancellor / CEO,Executive,Single-college,Citrus College,no,Superintendent/President,391258,47679
+1,chancellor,Chancellor / CEO,Executive,Single-college,City College of San Francisco,no,Chancellor,330000,29350
+1,chancellor,Chancellor / CEO,Executive,Single-college,College of Marin,no,Superintendent/ President,300479,70262
+1,chancellor,Chancellor / CEO,Executive,Single-college,College of the Canyons,no,Interim Superintendent/President,303000,20552
+1,chancellor,Chancellor / CEO,Executive,Single-college,College of the Desert,no,Superintendent/President,355000,20794
+1,chancellor,Chancellor / CEO,Executive,Single-college,College of the Redwoods,no,President/ Superintendent,322673,24500
+1,chancellor,Chancellor / CEO,Executive,Single-college,College of the Sequoias,no,Superintendent/ President,350000,20385
+1,chancellor,Chancellor / CEO,Executive,Single-college,College of the Siskiyous,no,Superintendent/ President,245000,23875
+1,chancellor,Chancellor / CEO,Executive,Single-college,Compton CCD,no,President/Chief Executive Officer,328911,17000
+1,chancellor,Chancellor / CEO,Executive,Single-college,Copper Mountain College,no,Superintendent/ President,315793,27940
+1,chancellor,Chancellor / CEO,Executive,Single-college,Cuesta College,no,Superintendent/ President,323564,12900
+1,chancellor,Chancellor / CEO,Executive,Single-college,El Camino College,no,President/ Superintendent,399814,18125
+1,chancellor,Chancellor / CEO,Executive,Single-college,Feather River College,no,President/ Superintendent,214139,28007
+1,chancellor,Chancellor / CEO,Executive,Single-college,Gavilan College,no,Superintendent/ President,305790,28500
+1,chancellor,Chancellor / CEO,Executive,Single-college,Glendale CCD,no,Superintendent/ President,315000,51330
+1,chancellor,Chancellor / CEO,Executive,Single-college,Hartnell College,no,Superintendent/ President,329272,49002
+1,chancellor,Chancellor / CEO,Executive,Single-college,Imperial Valley College,no,Superintendent/ President,262255,20853
+1,chancellor,Chancellor / CEO,Executive,Single-college,Lake Tahoe College,no,Superintendent/ President,306804,22030
+1,chancellor,Chancellor / CEO,Executive,Single-college,Lassen College,no,Superintendent/ President,244000,22793
+1,chancellor,Chancellor / CEO,Executive,Single-college,Long Beach City College,no,Superintendent-President,305000,32562
+1,chancellor,Chancellor / CEO,Executive,Single-college,Mendocino College,no,Superintendent/ President,261377,23100
+1,chancellor,Chancellor / CEO,Executive,Single-college,Merced College,no,Superintendent/ President,341775,30271
+1,chancellor,Chancellor / CEO,Executive,Single-college,Monterey Peninsula College,no,Superintendent/ President,295207,36624
+1,chancellor,Chancellor / CEO,Executive,Single-college,Mt. San Antonio College,no,President/ CEO,363491,39383
+1,chancellor,Chancellor / CEO,Executive,Single-college,Mt. San Jacinto College,no,Superintendent/ President,401107,25354
+1,chancellor,Chancellor / CEO,Executive,Single-college,Napa Valley College,no,Superintendent/ President,253590,14789
+1,chancellor,Chancellor / CEO,Executive,Single-college,Ohlone Community College District,no,President/ Superintendent,386000,18384
+1,chancellor,Chancellor / CEO,Executive,Single-college,Palo Verde College,no,Superintendent/ President,282000,25946
+1,chancellor,Chancellor / CEO,Executive,Single-college,Palomar College,no,Superintendent/President,314505,31246
+1,chancellor,Chancellor / CEO,Executive,Single-college,Pasadena City College,no,Superintendent-President,350000,30134
+1,chancellor,Chancellor / CEO,Executive,Single-college,Rio Hondo College,no,Superintendent/ President,378338,39233
+1,chancellor,Chancellor / CEO,Executive,Single-college,San Joaquin Delta College,no,Superintendent/ President,371145,
+1,chancellor,Chancellor / CEO,Executive,Single-college,Santa Barbara City College,no,Superintendent/ President,318000,29147
+1,chancellor,Chancellor / CEO,Executive,Single-college,Santa Monica College,no,Superintendent/ President,364373,41231
+1,chancellor,Chancellor / CEO,Executive,Single-college,Santa Rosa Junior College,no,President/ Superintendent,314664,33681
+1,chancellor,Chancellor / CEO,Executive,Single-college,Shasta College,no,Superintendent/ President,282990,17044
+1,chancellor,Chancellor / CEO,Executive,Single-college,Sierra College,no,Superintendent/ President,349960,31692
+1,chancellor,Chancellor / CEO,Executive,Single-college,Southwestern College,no,Superintendent-President,310972,28548
+1,chancellor,Chancellor / CEO,Executive,Single-college,Taft College,no,Superintendent/ President,300000,23057
+1,chancellor,Chancellor / CEO,Executive,Single-college,Victor Valley College,no,Superintendent/ President,338187,37558
+2,president,College President,Executive,Multi-college,Chabot-Las Positas CCD,no,College President,294470,56612
+2,president,College President,Executive,Multi-college,Coast CCD,no,President,317957,21400
+2,president,College President,Executive,Multi-college,Contra Costa CCD,no,College President - Los Medanos College,266430,53227
+2,president,College President,Executive,Multi-college,Foothill-De Anza CCD,no,President,350866,115291
+2,president,College President,Executive,Multi-college,Grossmont-Cuyamaca CCD,no,College President,334196,18425
+2,president,College President,Executive,Multi-college,Kern CCD,no,College President,355710,22910
+2,president,College President,Executive,Multi-college,Los Angeles CCD,no,President-(9 jobs),338115,50746
+2,president,College President,Executive,Multi-college,Los Rios CCD,no,College President,278213,17436
+2,president,College President,Executive,Multi-college,North Orange County CCD,no,College President,337215,33454
+2,president,College President,Executive,Multi-college,Peralta CCD,no,College President,268928,56040
+2,president,College President,Executive,Multi-college,Rancho Santiago CCD,no,President,341641,47276
+2,president,College President,Executive,Multi-college,Riverside CCD,no,President - Riverside City College,304813,29821
+2,president,College President,Executive,Multi-college,San Bernardino CCD,no,College President,342903,18979
+2,president,College President,Executive,Multi-college,San Diego CCD,no,College President,273255,24961
+2,president,College President,Executive,Multi-college,San Jose/ Evergreen CCD,no,College President,347160,55141
+2,president,College President,Executive,Multi-college,San Mateo County CCD,no,President,353256,29661
+2,president,College President,Executive,Multi-college,South Orange County CCD,no,President,319476,31225
+2,president,College President,Executive,Multi-college,State Center CCD,no,College President,305415,16559
+2,president,College President,Executive,Multi-college,Ventura County CCD,no,President,269865,33243
+2,president,College President,Executive,Multi-college,West Hills CCD,no,President,267946,21971
+2,president,College President,Executive,Multi-college,West Valley-Mission CCD,no,President,337807,30240
+2,president,College President,Executive,Multi-college,Yosemite CCD,yes,President,282745,29199
+2,president,College President,Executive,Multi-college,Yuba CCD,no,College President,226628,28785
+2,president,College President,Executive,Single-college,Allan Hancock College,no,Superintendent/ President,323768,9871
+2,president,College President,Executive,Single-college,Antelope Valley College,no,Superintendent/ President,311692,17500
+2,president,College President,Executive,Single-college,Barstow Community College,no,Superintendent-President,250000,20500
+2,president,College President,Executive,Single-college,Butte College,no,President/Superintendent,298164,22905
+2,president,College President,Executive,Single-college,Cabrillo College,no,Superintendent/ President CEO,337813,43713
+2,president,College President,Executive,Single-college,Cerritos College,no,President/ Superintendent,374346,34500
+2,president,College President,Executive,Single-college,Chaffey College,no,Superintendent/ President,496285,31527
+2,president,College President,Executive,Single-college,Citrus College,no,Superintendent/President,391258,47679
+2,president,College President,Executive,Single-college,City College of San Francisco,no,Chancellor,330000,29350
+2,president,College President,Executive,Single-college,College of Marin,no,Superintendent/ President,300479,70262
+2,president,College President,Executive,Single-college,College of the Canyons,no,Interim Superintendent/President,303000,20552
+2,president,College President,Executive,Single-college,College of the Desert,no,Superintendent/President,355000,20794
+2,president,College President,Executive,Single-college,College of the Redwoods,no,President/ Superintendent,322673,24500
+2,president,College President,Executive,Single-college,College of the Sequoias,no,Superintendent/ President,350000,20385
+2,president,College President,Executive,Single-college,College of the Siskiyous,no,Superintendent/ President,245000,23875
+2,president,College President,Executive,Single-college,Compton CCD,no,President/Chief Executive Officer,328911,17000
+2,president,College President,Executive,Single-college,Copper Mountain College,no,Superintendent/ President,315793,27940
+2,president,College President,Executive,Single-college,Cuesta College,no,Superintendent/ President,323564,12900
+2,president,College President,Executive,Single-college,El Camino College,no,President/ Superintendent,399814,18125
+2,president,College President,Executive,Single-college,Feather River College,no,President/ Superintendent,214139,28007
+2,president,College President,Executive,Single-college,Gavilan College,no,Superintendent/ President,305790,28500
+2,president,College President,Executive,Single-college,Glendale CCD,no,Superintendent/ President,315000,51330
+2,president,College President,Executive,Single-college,Hartnell College,no,Superintendent/ President,329272,49002
+2,president,College President,Executive,Single-college,Imperial Valley College,no,Superintendent/ President,262255,20853
+2,president,College President,Executive,Single-college,Lake Tahoe College,no,Superintendent/ President,306804,22030
+2,president,College President,Executive,Single-college,Lassen College,no,Superintendent/ President,244000,22793
+2,president,College President,Executive,Single-college,Long Beach City College,no,Superintendent-President,305000,32562
+2,president,College President,Executive,Single-college,Mendocino College,no,Superintendent/ President,261377,23100
+2,president,College President,Executive,Single-college,Merced College,no,Superintendent/ President,341775,30271
+2,president,College President,Executive,Single-college,Monterey Peninsula College,no,Superintendent/ President,295207,36624
+2,president,College President,Executive,Single-college,Mt. San Antonio College,no,President/ CEO,363491,39383
+2,president,College President,Executive,Single-college,Mt. San Jacinto College,no,Superintendent/ President,401107,25354
+2,president,College President,Executive,Single-college,Napa Valley College,no,Superintendent/ President,253590,14789
+2,president,College President,Executive,Single-college,Ohlone Community College District,no,President/ Superintendent,386000,18384
+2,president,College President,Executive,Single-college,Palo Verde College,no,Superintendent/ President,282000,25946
+2,president,College President,Executive,Single-college,Palomar College,no,Superintendent/President,314505,31246
+2,president,College President,Executive,Single-college,Pasadena City College,no,Superintendent-President,350000,30134
+2,president,College President,Executive,Single-college,Rio Hondo College,no,Superintendent/ President,378338,39233
+2,president,College President,Executive,Single-college,San Joaquin Delta College,no,Superintendent/ President,371145,
+2,president,College President,Executive,Single-college,Santa Barbara City College,no,Superintendent/ President,318000,29147
+2,president,College President,Executive,Single-college,Santa Monica College,no,Superintendent/ President,364373,41231
+2,president,College President,Executive,Single-college,Santa Rosa Junior College,no,President/ Superintendent,314664,33681
+2,president,College President,Executive,Single-college,Shasta College,no,Superintendent/ President,282990,17044
+2,president,College President,Executive,Single-college,Sierra College,no,Superintendent/ President,349960,31692
+2,president,College President,Executive,Single-college,Southwestern College,no,Superintendent-President,310972,28548
+2,president,College President,Executive,Single-college,Taft College,no,Superintendent/ President,300000,23057
+2,president,College President,Executive,Single-college,Victor Valley College,no,Superintendent/ President,338187,37558
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Chabot-Las Positas CCD,no,"Vice Chancellor, Business Services",294470,56612
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Coast CCD,no,VC - Finance & Administrative Services,317957,21400
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Contra Costa CCD,no,"Executive VC, Administrative Services",297528,53227
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Foothill-De Anza CCD,no,"VC, Business Services",312488,104200
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Grossmont-Cuyamaca CCD,no,Vice Chancellor Business Services,311580,18425
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Kern CCD,no,Chief Financial Officer,294892,22910
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Los Angeles CCD,no,"Vice Chancellor, Chief Financial Officer",338115,50746
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Los Rios CCD,no,Executive Vice Chancellor Finance & Admin,300291,17436
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,North Orange County CCD,no,"Vice Chancellor, Finance & Facilities",337215,33454
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Rancho Santiago CCD,no,VC Business Services,341641,47276
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Riverside CCD,no,"Vice Chancellor, Business and Financial Services",300644,38936
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,San Bernardino CCD,no,Executive Vice Chancellor,360049,18979
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,San Diego CCD,no,"Executive VC, Business & Technology",273255,24961
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,San Jose/ Evergreen CCD,no,"Vice Chancellor, Administrative Services",347160,55141
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,San Mateo County CCD,no,"Executive Vice Chancellor,",353256,29661
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,South Orange County CCD,no,Vice Chancellor of Business Services,354960,31225
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,State Center CCD,no,"Vice Chancellor, Finance & Administration",270511,
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Ventura County CCD,no,"Vice Chancellor, Business & Administrative Services",286273,33243
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,West Hills CCD,no,Vice Chancellor of Business and Fiscal,260144,21971
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,West Valley-Mission CCD,no,"Associate Vice Chancellor, Finance & Administration",292640,30240
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Yosemite CCD,yes,Vice Chancellor of District Administrative Services,255188,29199
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Multi-college,Yuba CCD,no,Vice Chancellor of Administrative Services,226628,28785
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Allan Hancock College,no,"Associate Superintendent/VP, Finance & Administration",246758,12425
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Antelope Valley College,no,Assistant Superintendent/VP Administrative Services,239285,17500
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Barstow Community College,no,"VP, Administrative Services",221354,20500
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Butte College,no,"VP, Administration",263656,22905
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Cabrillo College,no,"Asst. Superintendent/VP, Administrative Services",232776,43713
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Cerritos College,no,"Associate Superintendent, Business Services and Economic Development",257676,25142
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Chaffey College,no,"Associate Superintendent, Business Services and Economic Development",298812,31527
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Citrus College,no,VP of Finance and Admin Services,283607,35454
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,City College of San Francisco,no,Vice Chancellor of Finance & Administration,260449,29350
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,College of Marin,no,Vice President of Finance and Operations,249996,89401
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,College of the Canyons,no,"Interim Assistant Superintendent/VP, Business Services",233460,11902
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,College of the Desert,no,Interim Vice President Administrative Services,281726,20794
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,College of the Redwoods,no,Vice President - Administrative Services / Chief Business Officer,258544,24500
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,College of the Sequoias,no,"Assistant Superintendent/Vice President, Administrative Services",280843,20385
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,College of the Siskiyous,no,"Vice President, Administrative Services",149514,23875
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Compton CCD,no,Vice President Administrative Services,222211,17000
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Copper Mountain College,no,Chief Business Officer,202134,27940
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Cuesta College,no,"Assistant Superintendent/Vice President, Administrative Services",240870,12900
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,El Camino College,no,VP Admin Services,279600,18125
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Feather River College,no,VP Business Services,164229,16043
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Gavilan College,no,Vice President of Administrative Services,228993,28500
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Glendale CCD,no,"Vice President, Adminstrative Services",230220,51330
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Hartnell College,no,VP for Administrative Services,249003,49002
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Imperial Valley College,no,VP for Business Services,243423,
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Lake Tahoe College,no,Vice President of Administrative Services,190531,22030
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Lassen College,no,VP Administrative Services,214918,22793
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Long Beach City College,no,"VP, Business Services",259312,32562
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Mendocino College,no,"Vice President, Administrative Services/ Asst. Superintendent",223893,23100
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Merced College,no,"Assistant Superintendent/Vice President, Administrative Services",256650,30271
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Monterey Peninsula College,no,VP for Admin Services,216492,36624
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Mt. San Antonio College,no,"VP, Admin Services",310152,39383
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Mt. San Jacinto College,no,VP of Business Services,264912,12365
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Napa Valley College,no,"Assistant Superintendent/Vice President, Administrative Services",249816,14789
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Ohlone Community College District,no,"Vice President, Administrative and Technology Services (CBO)",285782,18384
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Palo Verde College,no,Assistant Superintendent/ VP of Administrative Services and College Advancement,231382,25945
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Palomar College,no,"Assistant Superintendent/Vice President, Finance and Administrative Services",315438,31246
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,College of the Redwoods,no,VP of Admin Services,195437,15000
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Rio Hondo College,no,"VP, Finance & Business",260961,39233
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,San Joaquin Delta College,no,VP of Admin Services,232301,
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Santa Barbara City College,no,Assistant Superintendent/Vice President of Business Services,214998,29147
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Santa Monica College,no,VP - Business & Administration,281170,41231
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Santa Rosa Junior College,no,VP Finance and Administrative Services,280980,33681
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Shasta College,no,Assistant Superintendent/Vice President of Administrative Services,189284,17044
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Sierra College,no,VP - Administrative Services,251862,31692
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Solano Community College*,no,VP of Finance & Admin,160144,25190
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Southwestern College,no,Executive Vice President of Administrative Services,191700,23057
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Taft College,no,Executive Vice President of Administrative Services,232702,23057
+3,vc_admin,"Vice Chancellor, Admin Services",Vice chancellors & VPs,Single-college,Victor Valley College,no,VP of Admin Services,261084,37558
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Chabot-Las Positas CCD,no,"Vice Chancellor, Human Resources",294470,56612
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Coast CCD,no,VC - HR,317957,21400
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Contra Costa CCD,no,"Associate Vice Chancellor, Human Resources",232524,53227
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Foothill-De Anza CCD,no,"VC, HR and Equal Opportunity",312488,104200
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Grossmont-Cuyamaca CCD,no,Vice Chancellor Human Resources,311580,18425
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Kern CCD,no,Vice Chancellor of Human Resources,294892,22910
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Los Angeles CCD,no,Vice Chancellor of Human Resources,338115,50746
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Los Rios CCD,no,"Vice Chancellor, HR",278213,17436
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,North Orange County CCD,no,"Vice Chancellor, Human Resources",337215,33454
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Peralta CCD,no,VC of Human Resources and Employee Relations,268928,56040
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Rancho Santiago CCD,no,"Vice Chancellor, Human Resources",341641,47276
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Riverside CCD,no,"Vice Chancellor, Human Resources & Employee Relations",273461,23745
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,San Bernardino CCD,no,"Vice Chancellor, Human Resources & Police Services",342903,18979
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,San Diego CCD,no,"VC, Human Resources",244740,24962
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,San Jose/ Evergreen CCD,no,"Vice Chancellor, HR",347160,55141
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,San Mateo County CCD,no,Chief Human Resources Officer,307488,29661
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,South Orange County CCD,no,Vice Chancellor of Human Resources,354960,31225
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,State Center CCD,no,"Vice Chancellor, Human Resources",270511,16559
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Ventura County CCD,no,"Vice Chancellor, Human Resources",286273,33243
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,West Hills CCD,no,"Associate Vice Chancellor, Human Resources",230230,21971
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,West Valley-Mission CCD,no,"Associate Vice Chancellor, Human Resources",292640,30240
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Yosemite CCD,yes,"Associate Vice Chancellor, Human Resources",228871,29199
+4,hr,Chief HR Officer,Vice chancellors & VPs,Multi-college,Yuba CCD,no,Associate Vice Chancellor of Human Resources,200314,28785
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Allan Hancock College,no,"Executive Director, Human Resources and Labor Relations",210782,9236
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Antelope Valley College,no,"Assistant Superintendent/VP People, Culture, and Talent and Title IX Coordinator",239285,17500
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Barstow Community College,no,"VP, Human Resources",208823,20500
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Butte College,no,"VP, Human Resources",263656,
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Cabrillo College,no,"VP, Human Resources and Labor Relations",221560,43713
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Cerritos College,no,"Executive Director, Human Resources",195660,25142
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Chaffey College,no,"Executive Director, Human Resources and Strategic Advisor",244200,31527
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Citrus College,no,Executive Director of Human Resources,246648,31256
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,City College of San Francisco,no,Associate Vice Chancellor of Human Resources and Compliance,231500,29350
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,College of Marin,no,Vice President of Human Resources,249996,71459
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,College of the Canyons,no,"Interim Assistant Superinterdent VP, HR & PD",223260,11250
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,College of the Desert,no,Vice President Human Resources and Employee Relations,270371,20794
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,College of the Redwoods,no,Director - Chief Human Resources Officer / Equal Employment Officer,228467,24500
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,College of the Sequoias,no,"Dean, Human Resource Services/ Legal Affairs",219391,20385
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,College of the Siskiyous,no,"Director, Human Resources",117006,23875
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Compton CCD,no,"Vice President, Human Resources",222211,17000
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Copper Mountain College,no,Chief HR Officer,202134,27940
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Cuesta College,no,"Vice President, Human Resources & Labor Relations",240870,12900
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,El Camino College,no,VP - HR,279600,18125
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Feather River College,no,Director of HR,118823,16043
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Gavilan College,no,Vice President of Human Resources,203631,28500
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Glendale CCD,no,"Vice President, Human Resources",230220,51330
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Hartnell College,no,"Vice President, Human Resources/EEO",249003,49002
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Imperial Valley College,no,Chief Human Resources Officer,266106,20853
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Lake Tahoe College,no,Director of Human Resources,124991,22030
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Lassen College,no,Director of Human Resources,161950,22793
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Long Beach City College,no,"VP, Human Resources",259312,32562
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Mendocino College,no,"Director, Human Resources",170174,23100
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Merced College,no,"Vice President, Human Resources",221723,30271
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Monterey Peninsula College,no,Chief of Human Resources & Labor Relations,216492,36624
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Mt. San Antonio College,no,"VP, HR",310152,39383
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Mt. San Jacinto College,no,Vice President of Human Resources,264912,12365
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Napa Valley College,no,"Assistant Superintendent/Vice President, Department of Human Resource",249816,14789
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Ohlone Community College District,no,"Vice President, HR and Training (CHRO)",285782,18384
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Palo Verde College,no,Vice President Human Resources and Employee Relations,220365,25945
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Palomar College,no,"Assistant Superintendent/Vice President, Human Resource Services",315438,31246
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,College of the Redwoods,no,Director of Human Services,155210,15000
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Rio Hondo College,no,"Vice President, Human Resources",260961,39233
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,San Joaquin Delta College,no,"Vice President, Human Resources & Risk Management",232301,
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Santa Barbara City College,no,Assistant Superintendent/Vice President of Human Resources,214998,29147
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Santa Monica College,no,VP - Human Resources,281170,41231
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Santa Rosa Junior College,no,VP HR,280980,33681
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Shasta College,no,Associate Vice President of Human Resources,172722,17044
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Sierra College,no,VP - HR,251862,31692
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Solano Community College*,no,Director of HR,123882,25190
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Southwestern College,no,Vice President of Human Resources,173877,23057
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Taft College,no,Vice President of Human Resources,232702,23057
+4,hr,Chief HR Officer,Vice chancellors & VPs,Single-college,Victor Valley College,no,"Vice President, Human Resources",261084,37558
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,Chabot-Las Positas CCD,no,"Vice President, Academic Services",221496,56612
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,Contra Costa CCD,no,"VP, Instruction -College (M11)",205584,53227
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,Foothill-De Anza CCD,no,"VP, Instruction",257625,88345
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,Grossmont-Cuyamaca CCD,no,Vice President Academic Affairs,221016,18425
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,Kern CCD,no,"VP, Instruction",267476,22910
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,Los Angeles CCD,no,"VP, Academic Affairs (11 jobs)",266383,50746
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,Los Rios CCD,no,"Associate Vice Chancellor, Instruction",237789,17436
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,North Orange County CCD,no,"VP, Instruction",239388,33454
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,Peralta CCD,no,VP of Instruction,212312,56040
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,Rancho Santiago CCD,no,"Vice President, Academic Affairs",262586,47276
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,San Bernardino CCD,no,College Vice President of Instruction,256538,18979
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,San Diego CCD,no,"VP, Instruction",213419,24961
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,San Jose/ Evergreen CCD,no,VP of Academic Affairs,247209,55141
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,San Mateo County CCD,no,VP of Instruction,263748,29661
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,South Orange County CCD,no,Vice President for Instruction,318636,31225
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,State Center CCD,no,"Vice President, Instruction",231096,16559
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,Ventura County CCD,no,"Vice President, Academic Affairs",205042,33243
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,West Valley-Mission CCD,no,"Vice President, Instruction",236928,
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,Yosemite CCD,yes,Vice President of Instruction,224206,29199
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Multi-college,Yuba CCD,no,Vice President of Instruction,200314,28785
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Allan Hancock College,no,"Associate Supt/ VP, Academic Affairs",246758,12425
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Antelope Valley College,no,Assistant Superintendent/VP Academic Affairs,239285,17500
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Barstow Community College,no,"VP, Academic Affairs",221354,20500
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Butte College,no,Asst. Superintentent/ VP of Instruction,290022,22905
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Cabrillo College,no,Asst. Superintentent/ VP of Instruction,232776,43713
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Cerritos College,no,"Associate Superintendent, Instruction and Institutional Effectiveness",257676,25142
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Chaffey College,no,"Associate Superintendent, Instruction and Institutional Effectiveness",298812,31527
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Citrus College,no,VP of Academic Affairs,283607,35454
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,City College of San Francisco,no,Vice Chancellor of Academic and Institutional Affairs,249235,29350
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,College of Marin,no,Assistant Superintendent/Vice President of Student Learning and Success,259284,57233
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,College of the Canyons,no,"Interim, Assistant Supt/ VP, Instruction",232992,23778
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,College of the Desert,no,"Interim VP, Instruction",259472,20794
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,College of the Redwoods,no,Vice President - Instruction,258544,24500
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,College of the Sequoias,no,"Assistant Superintendent/Vice President, Academic Services",280843,20385
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,College of the Siskiyous,no,VP Academic Affairs,183884,23875
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Copper Mountain College,no,Vice President of Academic Affairs,202134,27940
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Cuesta College,no,"Assistant Superintendent/Vice President, Instruction",240870,12900
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,El Camino College,no,VP - Academic Affairs,279600,18125
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Feather River College,no,VP Instruction,164229,16043
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Gavilan College,no,Vice President of Academic Affairs,228993,28500
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Glendale CCD,no,"Vice President, Instructional Services",230220,51330
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Hartnell College,no,VP for Academic Affairs,249003,49002
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Imperial Valley College,no,VP for Academic Services,238423,20853
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Lake Tahoe College,no,Vice President of Academic Affairs,190531,22030
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Lassen College,no,Vice President of Academic Services,214918,22793
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Long Beach City College,no,"Vice President, Academic Affairs",259312,32562
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Mendocino College,no,"Vice President, Academic Affairs/ Asst. Superintendent",223893,23100
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Merced College,no,"Assistant Superintendent/Vice President, Instruction",256650,30271
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Monterey Peninsula College,no,VP for Academic Affairs,216492,36624
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Mt. San Antonio College,no,"VP, Instruction",310152,39383
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Mt. San Jacinto College,no,VP of Instruction,264912,12365
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Napa Valley College,no,"Assistant Superintendent/Vice President, Academic Affairs",249816,14789
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Ohlone Community College District,no,Vice President/Academic Affairs/Deputy Superintendent (CIO),285782,18384
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Palo Verde College,no,Assistant Superintendent/Vice President of Instruction and Student Services,231382,25945
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Palomar College,no,"Assistant Superintendent/Vice President, Instruction",315438,31246
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,College of the Redwoods,no,"VP, Instruction",195437,15000
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Rio Hondo College,no,"VP, Academic Affairs",260961,39233
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,San Joaquin Delta College,no,Assistant Superintendent/ VP of Instruction,252267,
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Santa Barbara City College,no,VP/Assistant Superintendent - Academic Affairs,214998,29147
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Santa Monica College,no,"VP, Academic Affairs",281170,41231
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Santa Rosa Junior College,no,VP Academic Affairs/ Assistant Supt,280980,33681
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Shasta College,no,Assistant Superintendent/Vice President of Instruction,189284,17044
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Sierra College,no,VP - Instruction,251862,31692
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Southwestern College,no,VP of Instruction,173877,23057
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Taft College,no,VP of Instruction,232702,23057
+5,vp_instr,VP Instruction,Vice chancellors & VPs,Single-college,Victor Valley College,no,"Executive Vice President, Instruction",274116,37558
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,Chabot-Las Positas CCD,no,"Vice President, Student Services",221496,56612
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,Contra Costa CCD,no,"VP, Student Services - College (M11)",205584,53227
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,Foothill-De Anza CCD,no,"VP, Student Services",263429,90022
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,Grossmont-Cuyamaca CCD,no,Vice President Student Services,221016,18425
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,Kern CCD,no,"VP, Student Services",267476,22910
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,Los Angeles CCD,no,"VP, Student Services (10 jobs)",266383,50746
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,Los Rios CCD,no,"Associate Vice Chancellor, Educational Services",237789,17436
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,North Orange County CCD,no,"VP, Student Services",239388,33454
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,Peralta CCD,no,VP of Student Services,212312,56040
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,Rancho Santiago CCD,no,"Vice President, Student Services",262586,47276
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,San Bernardino CCD,no,College Vice President of Student Services,256538,18979
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,San Diego CCD,no,"VP, Student Services",213419,24961
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,San Jose/ Evergreen CCD,no,VP of Student Affairs,247209,55141
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,San Mateo County CCD,no,VP of Student Services,263748,29661
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,South Orange County CCD,no,Vice President for Student Services,318636,31225
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,State Center CCD,no,"Vice President, Student Services",231096,16559
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,Ventura County CCD,no,"Vice President, Student Support",205042,33243
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,West Hills CCD,no,VP of Student Services,230230,21971
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,West Valley-Mission CCD,no,"Vice President, Student Services",236928,30240
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,Yosemite CCD,yes,Vice President of Student Services,224206,29199
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Multi-college,Yuba CCD,no,Vice President of Student Services,200314,28785
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Allan Hancock College,no,"Associate Superintendent/VP, Student Services",246758,9236
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Antelope Valley College,no,Assistant Superintendent/VP Student Services,239285,17500
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Barstow Community College,no,"VP, Student Services",221354,20500
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Butte College,no,VP For Student Services,263656,
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Cabrillo College,no,Asst. Superintendent/VP of Student Services,232776,
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Cerritos College,no,"Associate Superintendent, Student Services & Strategic Communications",257676,25142
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Chaffey College,no,"Associate Superintendent, Student Services & Strategic Communications",298812,31527
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Citrus College,no,VP of Student Services,283607,35454
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,City College of San Francisco,no,Vice Chancellor of Student Development,260449,29350
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,College of Marin,no,Assistant Superintendent/Vice President of Student Learning and Success,259284,57233
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,College of the Canyons,no,"Assistant Superintendent/ VP, Student Services",247116,8554
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,College of the Desert,no,Vice President of Student Services,281726,20794
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,College of the Redwoods,no,Vice President - Student Services and Chief Student Services Officer,258544,24500
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,College of the Sequoias,no,"Assistant Superintendent/Vice President, Student Services",280843,20385
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,College of the Siskiyous,no,"VP, Student Services",183844,23875
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Compton CCD,no,"Vice President, Student Services",222211,17000
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Copper Mountain College,no,Vice President of Student Services,202134,27940
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Cuesta College,no,"Assistant Superintendent/Vice President, Student Success & Support Programs",240870,12900
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,El Camino College,no,VP - Student Support Services,279600,18125
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Feather River College,no,VP Student Services,164229,16043
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Gavilan College,no,Vice President/Assistant Superintendent Student Services,277709,28500
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Glendale CCD,no,"Vice President, Student Services",230220,51330
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Hartnell College,no,"VP, Student Affairs",249003,49002
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Imperial Valley College,no,VP for Student Services & Equity,238423,20853
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Lake Tahoe College,no,Vice President of Student Services,190531,22030
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Lassen College,no,Vice President of Student Services,214918,22793
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Long Beach City College,no,"EVP, Student Support Services",277028,32562
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Mendocino College,no,"Vice President, Student Services/ Asst. Superintendent",223893,23100
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Merced College,no,"Assistant Superintendent/Vice President, Student Services",256650,30271
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Monterey Peninsula College,no,VP for Student Services,216492,36624
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Mt. San Antonio College,no,"VP, Student Services",310152,39383
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Mt. San Jacinto College,no,VP of Student Services,264912,12365
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Napa Valley College,no,"Assistant Superintendent/Vice President, Student Affairs",249816,14789
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Ohlone Community College District,no,Vice President Student Services (CSSO),285782,18384
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Palo Verde College,no,Assistant Superintendent/Vice President of Instruction and Student Services,231382,25945
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Palomar College,no,"Assistant Superintendent/Vice President, Student Services",315438,31246
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,College of the Sequoias,no,"Assistant Superintendent/Vice President, Student Services",251920,19023
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Rio Hondo College,no,"VP, Student Services",260961,39233
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,San Joaquin Delta College,no,Assistant Superintendent/ VP of Student Services,252267,
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Santa Barbara City College,no,Assistant Superintendent/ VP of Student Services,214998,29147
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Santa Monica College,no,VP - Student Affairs,281170,41231
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Santa Rosa Junior College,no,VP Student Services/ Assistant Superintendent,280980,33681
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Shasta College,no,Assistant Superintendent/Vice President of Student Services,189284,17044
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Sierra College,no,VP - Student Services,251862,31692
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Solano Community College*,no,"VP, Student Services",135473,28852
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Southwestern College,no,Vice President of Student Services,173877,23507
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Taft College,no,Vice President of Student Services,232702,23507
+6,vp_ss,VP Student Services,Vice chancellors & VPs,Single-college,Victor Valley College,no,"Vice President, Student Services",261084,37558
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,Chabot-Las Positas CCD,no,"Vice President, Administrative Services",221496,56612
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,Contra Costa CCD,no,"VP, Business and Administrative Services (M11)",205584,53227
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,Foothill-De Anza CCD,no,"VP, Finance and Administrative Services",257625,88345
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,Grossmont-Cuyamaca CCD,no,Vice President Administrative Services,221016,18425
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,Kern CCD,no,"VP, Finance and Administrative Services",267476,22910
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,Los Angeles CCD,no,"VP, Administrative Services (8 jobs)",266383,50746
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,Los Rios CCD,no,"VP, Administrative Services",207262,17436
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,North Orange County CCD,no,"VP, Administrative Services",239388,33454
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,Peralta CCD,no,Vice President of Administrative Services,212312,56040
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,Rancho Santiago CCD,no,"Vice President, Administrative Services",262586,41556
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,San Bernardino CCD,no,College Vice President of Administrative Services,256538,18979
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,San Diego CCD,no,"VP, Administrative Services",213419,24961
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,San Jose/ Evergreen CCD,no,VP of Administrative Services,247209,55141
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,San Mateo County CCD,no,VP of Administration,263748,29661
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,South Orange County CCD,no,Vice President for College Administrative Services,318636,31225
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,State Center CCD,no,Vice President of Administrative Services,231096,16559
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,Ventura County CCD,no,"VP, Business Services",205042,33243
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,West Valley-Mission CCD,no,"Vice President, Administrative Services",236928,30240
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Multi-college,Yosemite CCD,yes,Vice President of College Administrative Services,224206,29199
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Allan Hancock College,no,"Associate Superintendent/VP, Finance & Administration",246758,12425
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Antelope Valley College,no,Assistant Superintendent/VP Administrative Services,239285,17500
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Barstow Community College,no,"VP, Administrative Services",221354,20500
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Butte College,no,"VP, Administration",263656,22905
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Cabrillo College,no,"Asst. Superintendent/VP, Administrative Services",232776,43713
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Cerritos College,no,"Associate Superintendent, Business Services and Economic Development",257676,25142
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Chaffey College,no,"Associate Superintendent, Business Services and Economic Development",298812,31527
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Citrus College,no,VP of Finance and Admin Services,283607,35454
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,City College of San Francisco,no,Vice Chancellor of Finance & Administration,260449,29350
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,College of Marin,no,Vice President of Finance and Operations,249996,89401
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,College of the Canyons,no,"Interim Assistant Superintendent/VP, Business Services",233460,11902
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,College of the Desert,no,Interim Vice President Administrative Services,281726,20794
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,College of the Redwoods,no,Vice President - Administrative Services / Chief Business Officer,258544,24500
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,College of the Sequoias,no,"Assistant Superintendent/Vice President, Administrative Services",280843,20385
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,College of the Siskiyous,no,"Vice President, Administrative Services",149514,23875
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Compton CCD,no,Vice President Administrative Services,222211,17000
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Copper Mountain College,no,Chief Business Officer,202134,27940
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Cuesta College,no,"Assistant Superintendent/Vice President, Administrative Services",240870,12900
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,El Camino College,no,VP Admin Services,279600,18125
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Feather River College,no,VP Business Services,164229,16043
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Gavilan College,no,Vice President of Administrative Services,228993,28500
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Glendale CCD,no,"Vice President, Adminstrative Services",230220,51330
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Hartnell College,no,VP for Administrative Services,249003,49002
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Imperial Valley College,no,VP for Business Services,243423,
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Lake Tahoe College,no,Vice President of Administrative Services,190531,22030
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Lassen College,no,VP Administrative Services,214918,22793
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Long Beach City College,no,"VP, Business Services",259312,32562
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Mendocino College,no,"Vice President, Administrative Services/ Asst. Superintendent",223893,23100
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Merced College,no,"Assistant Superintendent/Vice President, Administrative Services",256650,30271
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Monterey Peninsula College,no,VP for Admin Services,216492,36624
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Mt. San Antonio College,no,"VP, Admin Services",310152,39383
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Mt. San Jacinto College,no,VP of Business Services,264912,12365
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Napa Valley College,no,"Assistant Superintendent/Vice President, Administrative Services",249816,14789
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Ohlone Community College District,no,"Vice President, Administrative and Technology Services (CBO)",285782,18384
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Palo Verde College,no,Assistant Superintendent/ VP of Administrative Services and College Advancement,231382,25945
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Palomar College,no,"Assistant Superintendent/Vice President, Finance and Administrative Services",315438,31246
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,College of the Redwoods,no,VP of Admin Services,195437,15000
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Rio Hondo College,no,"VP, Finance & Business",260961,39233
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,San Joaquin Delta College,no,VP of Admin Services,232301,
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Santa Barbara City College,no,Assistant Superintendent/Vice President of Business Services,214998,29147
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Santa Monica College,no,VP - Business & Administration,281170,41231
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Santa Rosa Junior College,no,VP Finance and Administrative Services,280980,33681
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Shasta College,no,Assistant Superintendent/Vice President of Administrative Services,189284,17044
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Sierra College,no,VP - Administrative Services,251862,31692
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Solano Community College*,no,VP of Finance & Admin,160144,25190
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Southwestern College,no,Executive Vice President of Administrative Services,191700,23057
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Taft College,no,Executive Vice President of Administrative Services,232702,23057
+7,vp_admin,VP College Admin Services,Vice chancellors & VPs,Single-college,Victor Valley College,no,VP of Admin Services,261084,37558
+8,dean_instr,Instructional Dean,Deans,Multi-college,Chabot-Las Positas CCD,no,Dean,191691,56612
+8,dean_instr,Instructional Dean,Deans,Multi-college,Coast CCD,no,Dean,217655,21400
+8,dean_instr,Instructional Dean,Deans,Multi-college,Contra Costa CCD,no,Dean (M8),177264,53227
+8,dean_instr,Instructional Dean,Deans,Multi-college,Foothill-De Anza CCD,no,Division Dean,228632,79966
+8,dean_instr,Instructional Dean,Deans,Multi-college,Grossmont-Cuyamaca CCD,no,Dean,185402,18425
+8,dean_instr,Instructional Dean,Deans,Multi-college,Kern CCD,no,Dean of Instruction,231056,22910
+8,dean_instr,Instructional Dean,Deans,Multi-college,Los Angeles CCD,no,Dean  (90 jobs total all Deans),217932,50746
+8,dean_instr,Instructional Dean,Deans,Multi-college,Los Rios CCD,no,Dean (Instructional),182216,17436
+8,dean_instr,Instructional Dean,Deans,Multi-college,North Orange County CCD,no,"Dean, Division",218619,33454
+8,dean_instr,Instructional Dean,Deans,Multi-college,Peralta CCD,no,Dean of Academic/ Student Affairs,184004,56040
+8,dean_instr,Instructional Dean,Deans,Multi-college,Rancho Santiago CCD,no,Dean,245788,47276
+8,dean_instr,Instructional Dean,Deans,Multi-college,Riverside CCD,no,Dean of Instruction,221262,23143
+8,dean_instr,Instructional Dean,Deans,Multi-college,San Bernardino CCD,no,Division Dean,221607,18979
+8,dean_instr,Instructional Dean,Deans,Multi-college,San Diego CCD,no,Dean,173824,24961
+8,dean_instr,Instructional Dean,Deans,Multi-college,San Jose/ Evergreen CCD,no,Division Dean,223960,55141
+8,dean_instr,Instructional Dean,Deans,Multi-college,San Mateo County CCD,no,Division Dean,244800,29661
+8,dean_instr,Instructional Dean,Deans,Multi-college,South Orange County CCD,no,Dean,272472,31225
+8,dean_instr,Instructional Dean,Deans,Multi-college,State Center CCD,no,"Dean, Instruction",199629,16559
+8,dean_instr,Instructional Dean,Deans,Multi-college,Ventura County CCD,no,Dean,190623,33243
+8,dean_instr,Instructional Dean,Deans,Multi-college,West Hills CCD,no,Dean,193685,21951
+8,dean_instr,Instructional Dean,Deans,Multi-college,West Valley-Mission CCD,no,Dean,209411,30240
+8,dean_instr,Instructional Dean,Deans,Multi-college,Yosemite CCD,yes,Dean of (Academic Area),203832,29199
+8,dean_instr,Instructional Dean,Deans,Multi-college,Yuba CCD,no,Dean,165074,28785
+8,dean_instr,Instructional Dean,Deans,Single-college,Allan Hancock College,no,"Dean, Academic Affairs",192891,9236
+8,dean_instr,Instructional Dean,Deans,Single-college,Antelope Valley College,no,Dean,203060,17500
+8,dean_instr,Instructional Dean,Deans,Single-college,Barstow Community College,no,"Dean, Instruction",175337,20500
+8,dean_instr,Instructional Dean,Deans,Single-college,Butte College,no,Dean of Instruction,202992,
+8,dean_instr,Instructional Dean,Deans,Single-college,Cabrillo College,no,Academic Dean,196060,43713
+8,dean_instr,Instructional Dean,Deans,Single-college,Cerritos College,no,Dean,195660,25142
+8,dean_instr,Instructional Dean,Deans,Single-college,Chaffey College,no,Dean,226908,31527
+8,dean_instr,Instructional Dean,Deans,Single-college,Citrus College,no,Dean,234305,29854
+8,dean_instr,Instructional Dean,Deans,Single-college,City College of San Francisco,no,Associate Vice Chancellor Instructional Support Services,238504,29350
+8,dean_instr,Instructional Dean,Deans,Single-college,College of Marin,no,Dean of Instruction,196236,
+8,dean_instr,Instructional Dean,Deans,Single-college,College of the Canyons,no,Dean,205200,24375
+8,dean_instr,Instructional Dean,Deans,Single-college,College of the Desert,no,Dean,197208,20794
+8,dean_instr,Instructional Dean,Deans,Single-college,College of the Redwoods,no,Executive Dean,201323,24500
+8,dean_instr,Instructional Dean,Deans,Single-college,College of the Sequoias,no,Dean,219391,20385
+8,dean_instr,Instructional Dean,Deans,Single-college,College of the Siskiyous,no,"Dean, Liberal Arts",144492,23875
+8,dean_instr,Instructional Dean,Deans,Single-college,Compton CCD,no,Dean of Student Success,165817,17000
+8,dean_instr,Instructional Dean,Deans,Single-college,Copper Mountain College,no,Dean of Arts and Sciences,172833,27940
+8,dean_instr,Instructional Dean,Deans,Single-college,Cuesta College,no,"Dean, Instruction",193332,12900
+8,dean_instr,Instructional Dean,Deans,Single-college,El Camino College,no,Dean,200580,18125
+8,dean_instr,Instructional Dean,Deans,Single-college,Feather River College,no,Assistant Dean of Instruction,114470,16043
+8,dean_instr,Instructional Dean,Deans,Single-college,Gavilan College,no,Dean,169845,28500
+8,dean_instr,Instructional Dean,Deans,Single-college,Glendale CCD,no,"Dean, Instructional Services",164232,51330
+8,dean_instr,Instructional Dean,Deans,Single-college,Hartnell College,no,Dean of Academic Affairs,194804,49002
+8,dean_instr,Instructional Dean,Deans,Single-college,Imperial Valley College,no,Instructional Dean,219519,18900
+8,dean_instr,Instructional Dean,Deans,Single-college,Lake Tahoe College,no,Dean of Instruction,163279,22030
+8,dean_instr,Instructional Dean,Deans,Single-college,Lassen College,no,Dean of Instruction,203144,22793
+8,dean_instr,Instructional Dean,Deans,Single-college,Long Beach City College,no,Academic Dean,184980,32562
+8,dean_instr,Instructional Dean,Deans,Single-college,Mendocino College,no,Dean of Instruction,175753,23100
+8,dean_instr,Instructional Dean,Deans,Single-college,Merced College,no,Instructional Dean,198550,30271
+8,dean_instr,Instructional Dean,Deans,Single-college,Monterey Peninsula College,no,Dean of Instruction,178764,36624
+8,dean_instr,Instructional Dean,Deans,Single-college,Mt. San Antonio College,no,Division Dean,227580,29032
+8,dean_instr,Instructional Dean,Deans,Single-college,Mt. San Jacinto College,no,Dean of Instruction,205782,12365
+8,dean_instr,Instructional Dean,Deans,Single-college,Napa Valley College,no,Dean III,163104,14789
+8,dean_instr,Instructional Dean,Deans,Single-college,Ohlone Community College District,no,Academic Dean,203103,18384
+8,dean_instr,Instructional Dean,Deans,Single-college,Palo Verde College,no,Dean of Instruction and Student Services,181294,25945
+8,dean_instr,Instructional Dean,Deans,Single-college,Palomar College,no,"Dean, Instructional; & Dean of Instruction",285812,31246
+8,dean_instr,Instructional Dean,Deans,Single-college,Chaffey College,no,Dean,195660,25142
+8,dean_instr,Instructional Dean,Deans,Single-college,Rio Hondo College,no,"Dean, Instructional",220014,39233
+8,dean_instr,Instructional Dean,Deans,Single-college,San Joaquin Delta College,no,Dean of Instruction,189936,
+8,dean_instr,Instructional Dean,Deans,Single-college,Santa Barbara City College,no,"Dean, Educational Programs",191775,29147
+8,dean_instr,Instructional Dean,Deans,Single-college,Santa Monica College,no,"Dean, Academic Affairs",201075,41231
+8,dean_instr,Instructional Dean,Deans,Single-college,Santa Rosa Junior College,no,Dean,214140,33681
+8,dean_instr,Instructional Dean,Deans,Single-college,Shasta College,no,Division Dean,159709,17044
+8,dean_instr,Instructional Dean,Deans,Single-college,Sierra College,no,Dean,178183,31692
+8,dean_instr,Instructional Dean,Deans,Single-college,Southwestern College,no,Dean of Instruction and CTE,136237,23507
+8,dean_instr,Instructional Dean,Deans,Single-college,Taft College,no,Dean of Instruction and CTE,182328,23507
+8,dean_instr,Instructional Dean,Deans,Single-college,Victor Valley College,no,Instructional Dean,199272,37558
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Chabot-Las Positas CCD,no,"Dean, Student Services",191691,56612
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Coast CCD,no,Dean,217655,21400
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Contra Costa CCD,no,Dean (M8),177264,53227
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Foothill-De Anza CCD,no,"Dean, Student Affairs & Activities",218328,76989
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Grossmont-Cuyamaca CCD,no,"Vice President, Student Services",221016,18425
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Kern CCD,no,Dean of Students,231056,22910
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Los Angeles CCD,no,Dean  (90 jobs total all Deans),217932,50746
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Los Rios CCD,no,"Associate VP, Student Services",194336,17436
+9,dean_ss,Dean of Student Services,Deans,Multi-college,North Orange County CCD,no,"Dean, Student Support Services",218619,33454
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Peralta CCD,no,Dean of Student Services,184004,56040
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Rancho Santiago CCD,no,"Assistant Dean, Student Services",194655,47276
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Riverside CCD,no,"Dean, Student Services",208593,36670
+9,dean_ss,Dean of Student Services,Deans,Multi-college,San Bernardino CCD,no,"Dean, Student Services",221607,18979
+9,dean_ss,Dean of Student Services,Deans,Multi-college,San Diego CCD,no,Dean,173824,24961
+9,dean_ss,Dean of Student Services,Deans,Multi-college,San Jose/ Evergreen CCD,no,"Division Dean, Student Success",223960,55141
+9,dean_ss,Dean of Student Services,Deans,Multi-college,San Mateo County CCD,no,Dean of Enrollment Services & Support Programs,244800,29661
+9,dean_ss,Dean of Student Services,Deans,Multi-college,South Orange County CCD,no,Dean of Counseling Services,272472,31225
+9,dean_ss,Dean of Student Services,Deans,Multi-college,State Center CCD,no,"Dean, Students",199629,16559
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Ventura County CCD,no,Dean,190623,23752
+9,dean_ss,Dean of Student Services,Deans,Multi-college,West Hills CCD,no,Dean Student Services,193685,21951
+9,dean_ss,Dean of Student Services,Deans,Multi-college,West Valley-Mission CCD,no,Dean,209411,30240
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Yosemite CCD,yes,Dean of Student Services,203832,29199
+9,dean_ss,Dean of Student Services,Deans,Multi-college,Yuba CCD,no,Dean of Student Services,142754,28785
+9,dean_ss,Dean of Student Services,Deans,Single-college,Allan Hancock College,no,"Dean, Student Services/ Counseling & Matriculation",192891,9236
+9,dean_ss,Dean of Student Services,Deans,Single-college,Antelope Valley College,no,"Dean, Student Support Services",203060,17500
+9,dean_ss,Dean of Student Services,Deans,Single-college,Barstow Community College,no,"Dean, Counseling & Student Success",175337,20500
+9,dean_ss,Dean of Student Services,Deans,Single-college,Butte College,no,Dean of Student Services,202992,
+9,dean_ss,Dean of Student Services,Deans,Single-college,Cabrillo College,no,"Dean, Student Services",196060,43713
+9,dean_ss,Dean of Student Services,Deans,Single-college,City College of San Francisco,no,Dean of Student Success,202913,29350
+9,dean_ss,Dean of Student Services,Deans,Single-college,College of Marin,no,Dean of Educational Success Programs,196236,101909
+9,dean_ss,Dean of Student Services,Deans,Single-college,College of the Canyons,no,"Associate Vice President, Student Services",141552,25687
+9,dean_ss,Dean of Student Services,Deans,Single-college,College of the Desert,no,"Associate Dean, Student Services",183122,20794
+9,dean_ss,Dean of Student Services,Deans,Single-college,College of the Redwoods,no,Director - Admissions and Records,173763,24500
+9,dean_ss,Dean of Student Services,Deans,Single-college,College of the Sequoias,no,"Dean, Student Services",219391,20385
+9,dean_ss,Dean of Student Services,Deans,Single-college,Compton CCD,no,Dean of Counseling and Guided Pathways,165817,17000
+9,dean_ss,Dean of Student Services,Deans,Single-college,Copper Mountain College,no,Dean of Student Services,172833,27940
+9,dean_ss,Dean of Student Services,Deans,Single-college,Cuesta College,no,"Dean, Student Success and Support Programs",193332,12900
+9,dean_ss,Dean of Student Services,Deans,Single-college,El Camino College,no,Dean of Student Services/ Enrollment Services,200580,18125
+9,dean_ss,Dean of Student Services,Deans,Single-college,Gavilan College,no,"Dean of Counseling, Student Success, and Equity",169845,28500
+9,dean_ss,Dean of Student Services,Deans,Single-college,Glendale CCD,no,"Dean, Student Services",164232,51330
+9,dean_ss,Dean of Student Services,Deans,Single-college,Hartnell College,no,Dean of Student Success,194804,49002
+9,dean_ss,Dean of Student Services,Deans,Single-college,Imperial Valley College,no,Dean Student Development & Activities,219519,20853
+9,dean_ss,Dean of Student Services,Deans,Single-college,Lassen College,no,Dean of Student Services,203144,22793
+9,dean_ss,Dean of Student Services,Deans,Single-college,Long Beach City College,no,"Dean, Counseling & Student Support Services",184980,32562
+9,dean_ss,Dean of Student Services,Deans,Single-college,Mendocino College,no,Dean of Counseling & Retention,175753,23100
+9,dean_ss,Dean of Student Services,Deans,Single-college,Merced College,no,"Dean, Student Services",198550,30271
+9,dean_ss,Dean of Student Services,Deans,Single-college,Monterey Peninsula College,no,Dean of Student Services,178764,36624
+9,dean_ss,Dean of Student Services,Deans,Single-college,Mt. San Antonio College,no,"Dean, Student Services",227580,29032
+9,dean_ss,Dean of Student Services,Deans,Single-college,Mt. San Jacinto College,no,Dean of Student Services,205782,12365
+9,dean_ss,Dean of Student Services,Deans,Single-college,Napa Valley College,no,"Dean, Student Affairs, Student Life and Engagement",163104,14789
+9,dean_ss,Dean of Student Services,Deans,Single-college,Palo Verde College,no,Dean of Student Services,181294,25945
+9,dean_ss,Dean of Student Services,Deans,Single-college,Palomar College,no,"Dean, Student Success, Equity, and Counseling; & Dean, Student Life and Leadership",285812,31246
+9,dean_ss,Dean of Student Services,Deans,Single-college,College of the Redwoods,no,Director of Admissions and Records,108763,15000
+9,dean_ss,Dean of Student Services,Deans,Single-college,Rio Hondo College,no,"Dean, Counseling & Student Success",220014,39233
+9,dean_ss,Dean of Student Services,Deans,Single-college,San Joaquin Delta College,no,Associate VP of Student Services,200382,
+9,dean_ss,Dean of Student Services,Deans,Single-college,Santa Barbara City College,no,"Dean, Student Affairs",191775,29147
+9,dean_ss,Dean of Student Services,Deans,Single-college,Santa Monica College,no,"Associate Dean, Student Life",182301,41231
+9,dean_ss,Dean of Student Services,Deans,Single-college,Santa Rosa Junior College,no,"Executive Dean, SRJC Petaluma",217884,22732
+9,dean_ss,Dean of Student Services,Deans,Single-college,Shasta College,no,Dean of Student Services,159709,17044
+9,dean_ss,Dean of Student Services,Deans,Single-college,Sierra College,no,Dean - Student Services,178183,31692
+9,dean_ss,Dean of Student Services,Deans,Single-college,Southwestern College,no,Dean of Student Services,133148,22465
+9,dean_ss,Dean of Student Services,Deans,Single-college,Taft College,no,Dean of Student Services,182328,22465
+9,dean_ss,Dean of Student Services,Deans,Single-college,Victor Valley College,no,"Dean, Student Services",199272,37558
+10,ar,Admissions & Records Lead,Deans,Multi-college,Chabot-Las Positas CCD,no,"Director, Admissions and Records",178325,56612
+10,ar,Admissions & Records Lead,Deans,Multi-college,Coast CCD,no,"Director, Enrollment Services",188023,21400
+10,ar,Admissions & Records Lead,Deans,Multi-college,Contra Costa CCD,no,Director of Admissions and Records (M7),168720,53227
+10,ar,Admissions & Records Lead,Deans,Multi-college,Foothill-De Anza CCD,no,"Dean, Enrollment Services",218328,76989
+10,ar,Admissions & Records Lead,Deans,Multi-college,Grossmont-Cuyamaca CCD,no,"Director, Admissions and Records",133311,18425
+10,ar,Admissions & Records Lead,Deans,Multi-college,Kern CCD,no,"Director, Admissions and Records",190090,22910
+10,ar,Admissions & Records Lead,Deans,Multi-college,Los Angeles CCD,no,Dean (90 jobs total all Deans),217932,50746
+10,ar,Admissions & Records Lead,Deans,Multi-college,Los Rios CCD,no,"Director V, Admissions & Records",148226,17436
+10,ar,Admissions & Records Lead,Deans,Multi-college,North Orange County CCD,no,"Dean, Enrollment Services",218619,33454
+10,ar,Admissions & Records Lead,Deans,Multi-college,Rancho Santiago CCD,no,"Dean, Enrollment & Support Services",245788,47276
+10,ar,Admissions & Records Lead,Deans,Multi-college,Riverside CCD,no,"Dean, Enrollment Services and Engagement",214609,24858
+10,ar,Admissions & Records Lead,Deans,Multi-college,San Bernardino CCD,no,"College Director, Admissions & Records",173635,18979
+10,ar,Admissions & Records Lead,Deans,Multi-college,San Diego CCD,no,Student Services Supervisor II,114431,24961
+10,ar,Admissions & Records Lead,Deans,Multi-college,San Jose/ Evergreen CCD,no,Dean of Enrollment Services,203289,55141
+10,ar,Admissions & Records Lead,Deans,Multi-college,San Mateo County CCD,no,Dean of Enrollment Services & Support Programs,244800,29661
+10,ar,Admissions & Records Lead,Deans,Multi-college,South Orange County CCD,no,Dean of Enrollment Services,272472,31225
+10,ar,Admissions & Records Lead,Deans,Multi-college,State Center CCD,no,Director of Admissions & Records,164236,16559
+10,ar,Admissions & Records Lead,Deans,Multi-college,Ventura County CCD,no,Dean,190623,33243
+10,ar,Admissions & Records Lead,Deans,Multi-college,West Hills CCD,no,Director of Admissions and Records,171189,21951
+10,ar,Admissions & Records Lead,Deans,Multi-college,West Valley-Mission CCD,no,"Dean, Enrollment Services",209411,30240
+10,ar,Admissions & Records Lead,Deans,Multi-college,Yosemite CCD,yes,Dean of Enrollment Services,203832,29199
+10,ar,Admissions & Records Lead,Deans,Multi-college,Yuba CCD,no,District Registrar,139861,28785
+10,ar,Admissions & Records Lead,Deans,Single-college,Allan Hancock College,no,"Director, Admissions and Records",166392,9236
+10,ar,Admissions & Records Lead,Deans,Single-college,Antelope Valley College,no,"Dean, Enrollment Services",195250,17500
+10,ar,Admissions & Records Lead,Deans,Single-college,Barstow Community College,no,"Dean, Enrollment Management & Services",175337,20500
+10,ar,Admissions & Records Lead,Deans,Single-college,Butte College,no,Director of Admissions & Records,193210,22905
+10,ar,Admissions & Records Lead,Deans,Single-college,Cabrillo College,no,Director of Admissions and Records,161299,43713
+10,ar,Admissions & Records Lead,Deans,Single-college,Cerritos College,no,"Interim Executive Director, Enrollment Services & Student Support",186216,25142
+10,ar,Admissions & Records Lead,Deans,Single-college,Chaffey College,no,"Director, Admissions and Records",190860,31527
+10,ar,Admissions & Records Lead,Deans,Single-college,Citrus College,no,Dean of Enrollment Services,234305,29854
+10,ar,Admissions & Records Lead,Deans,Single-college,City College of San Francisco,no,Dean of Enrollment Services,228233,29350
+10,ar,Admissions & Records Lead,Deans,Single-college,College of Marin,no,Dean of Enrollment Services,196236,59670
+10,ar,Admissions & Records Lead,Deans,Single-college,College of the Canyons,no,"Associate Dean, Admissions & Records",184116,9370
+10,ar,Admissions & Records Lead,Deans,Single-college,College of the Desert,no,"Director, Admissions & Records",169035,20794
+10,ar,Admissions & Records Lead,Deans,Single-college,College of the Redwoods,no,Dean - Enrollment Services,182395,24500
+10,ar,Admissions & Records Lead,Deans,Single-college,College of the Sequoias,no,"Director, Admissions & Records",198757,20385
+10,ar,Admissions & Records Lead,Deans,Single-college,College of the Siskiyous,no,"Director, Admissions & Records",113760,23875
+10,ar,Admissions & Records Lead,Deans,Single-college,Compton CCD,no,Director Admissions & Records,126733,17000
+10,ar,Admissions & Records Lead,Deans,Single-college,Copper Mountain College,no,Dean of Student Services,202134,27940
+10,ar,Admissions & Records Lead,Deans,Single-college,El Camino College,no,Registrar,171168,18125
+10,ar,Admissions & Records Lead,Deans,Single-college,Feather River College,no,Registrar,94947,16043
+10,ar,Admissions & Records Lead,Deans,Single-college,Gavilan College,no,Director of Admissions & Records,145057,28500
+10,ar,Admissions & Records Lead,Deans,Single-college,Glendale CCD,no,"Director, Admission & Records",145140,51330
+10,ar,Admissions & Records Lead,Deans,Single-college,Hartnell College,no,Dean Student Services (Enrollment Services),194804,49002
+10,ar,Admissions & Records Lead,Deans,Single-college,Imperial Valley College,no,Director of Admissions & Records,150449,20853
+10,ar,Admissions & Records Lead,Deans,Single-college,Lake Tahoe College,no,Director of Enrollment Services,91969,22030
+10,ar,Admissions & Records Lead,Deans,Single-college,Lassen College,no,Dean of Student Services,128708,22793
+10,ar,Admissions & Records Lead,Deans,Single-college,Long Beach City College,no,"Dean, Enrollment Servces",184980,32562
+10,ar,Admissions & Records Lead,Deans,Single-college,Mendocino College,no,Director of Enrollment Services,170174,23100
+10,ar,Admissions & Records Lead,Deans,Single-college,Merced College,no,"Director, Admissions, Records & Follow Up Services",147312,30271
+10,ar,Admissions & Records Lead,Deans,Single-college,Monterey Peninsula College,no,Director of Admissions & Records,126216,36624
+10,ar,Admissions & Records Lead,Deans,Single-college,Mt. San Antonio College,no,"Director, Admissions and Records",199428,29032
+10,ar,Admissions & Records Lead,Deans,Single-college,Mt. San Jacinto College,no,Director Admissions & Records,137634,12365
+10,ar,Admissions & Records Lead,Deans,Single-college,Napa Valley College,no,"Dean, Enrollment Services",155340,14789
+10,ar,Admissions & Records Lead,Deans,Single-college,Ohlone Community College District,no,"Director, Admissions & Records",159135,18384
+10,ar,Admissions & Records Lead,Deans,Single-college,Palo Verde College,no,Executive Director A&R,156609,25945
+10,ar,Admissions & Records Lead,Deans,Single-college,Palomar College,no,Dean of Enrollment Services,285812,31246
+10,ar,Admissions & Records Lead,Deans,Single-college,College of the Redwoods,no,Dean of Enrollment Services,98343,15000
+10,ar,Admissions & Records Lead,Deans,Single-college,Rio Hondo College,no,"Director, Admission & Records",189784,39233
+10,ar,Admissions & Records Lead,Deans,Single-college,San Joaquin Delta College,no,Director of Admissions & Records,153319,
+10,ar,Admissions & Records Lead,Deans,Single-college,Santa Barbara City College,no,Senior Director of Admissions & Records and Dual Enrollment,169519,29147
+10,ar,Admissions & Records Lead,Deans,Single-college,Santa Monica College,no,"Dean, Enrollment Services",201075,41231
+10,ar,Admissions & Records Lead,Deans,Single-college,Santa Rosa Junior College,no,"Director, Admissions, Records & Enrollment Services",170208,33681
+10,ar,Admissions & Records Lead,Deans,Single-college,Shasta College,no,Associate Dean of Student Services,145512,17044
+10,ar,Admissions & Records Lead,Deans,Single-college,Sierra College,no,"Director - Enrollment Services, Admissions & Records",173727,31692
+10,ar,Admissions & Records Lead,Deans,Single-college,Southwestern College,no,Director of Admissions and Records,101662,23507
+10,ar,Admissions & Records Lead,Deans,Single-college,Taft College,no,Director of Admissions and Records,101662,23507
+10,ar,Admissions & Records Lead,Deans,Single-college,Victor Valley College,no,"Director, Admissions & Records",172128,37558
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Chabot-Las Positas CCD,no,"Director, Business Services",221496,56612
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Coast CCD,no,"Executive Director, Fiscal Services",251578,21400
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Contra Costa CCD,no,Director of District Finance Services (M9),186240,56809
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Grossmont-Cuyamaca CCD,no,Senior Director Fiscal Services,152487,18425
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Kern CCD,no,"Director, Budget Operations",220053,22910
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Los Angeles CCD,no,Director of Accounting-C1026,266383,50746
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Los Rios CCD,no,"Director I, Accounting Services",207262,17436
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,North Orange County CCD,no,"Executive District Director, Fiscal Affairs",239388,33454
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Peralta CCD,no,Director of Fiscal Services,184004,56040
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Rancho Santiago CCD,no,Assistant VC of Business Services,262586,47276
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Riverside CCD,no,Controller,214609,38810
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,San Bernardino CCD,no,Director Fiscal Services,201004,18979
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,San Jose/ Evergreen CCD,no,Executive Director of Fiscal Services,235299,55141
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,San Mateo County CCD,no,Controller,225204,29661
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,South Orange County CCD,no,Executive Director of Fiscal Services,285768,31225
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,State Center CCD,no,District Director of Finance,181070,16559
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Ventura County CCD,no,Director of Fiscal Services,195276,33243
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,West Hills CCD,no,Director of Fiscal Services,171189,21951
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,West Valley-Mission CCD,no,"Director, Accounting",167681,30240
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Yosemite CCD,yes,Controller,209844,29199
+11,acct,Director of Accounting / Controller,Directors & staff,Multi-college,Yuba CCD,no,Director of Fiscal Services,150123,28785
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Allan Hancock College,no,"Director, Business Services",176527,9236
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Antelope Valley College,no,"Dirctor, Financial & Fiscal Services",140426,17500
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Barstow Community College,no,"Director, Fiscal Services",150875,20500
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Butte College,no,Director of Fiscal Services,193210,22905
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Cabrillo College,no,"Director, Budget and Fiscal Services",177832,43713
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Cerritos College,no,"Executive Director, Business Services",195660,25142
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Chaffey College,no,"Executive Director, Business Services",226908,31527
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Citrus College,no,Director of Fiscal Services,234305,29854
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,City College of San Francisco,no,Senior Director of Budget and Accounting,228233,29350
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,College of Marin,no,Director of Fiscal Services,180744,72915
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,College of the Canyons,no,"Associate Vice President, Business Services",210876,11902
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,College of the Desert,no,"Director, Fiscal Services",197208,20794
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,College of the Redwoods,no,Director- Administrative Services,182395,24500
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,College of the Sequoias,no,Chief Accounting Officer,198757,20385
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,College of the Siskiyous,no,"Director, Fiscal Services",117006,23875
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Compton CCD,no,Director of Accounting,150401,17000
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Cuesta College,no,Director of Fiscal Services,179520,12900
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,El Camino College,no,Business Manager,200580,18125
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Gavilan College,no,Director of Fiscal Services,186829,28500
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Glendale CCD,no,"Director, Accounting",145410,51330
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Hartnell College,no,Accounting Manager,139314,49002
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Imperial Valley College,no,Director of Fiscal Services,170055,20853
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Lake Tahoe College,no,Director of Fiscal Services,124991,22030
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Lassen College,no,Director of Fiscal Services,161950,22793
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Long Beach City College,no,Director of Fiscal Services,173605,32562
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Mendocino College,no,Director of Business Services,170174,23100
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Merced College,no,"Director, Business & Fiscal Services",163013,30271
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Monterey Peninsula College,no,Director of Fiscal Services,160668,36624
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Mt. San Antonio College,no,"Director, Accounting",184128,29032
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Mt. San Jacinto College,no,Director of Budget and Accounting,161590,12365
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Napa Valley College,no,Controller,163104,14789
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Ohlone Community College District,no,"Executive Director, Fiscal Services",223920,18384
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Palo Verde College,no,Director of Fiscal Services,156609,25945
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Palomar College,no,"Senior Director, Fiscal Services",285812,31246
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,College of the Redwoods,no,"Director, Administrative Services",117603,15000
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Rio Hondo College,no,Director of Accounting,189784,39233
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,San Joaquin Delta College,no,Director of Fiscal Services,170648,
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Santa Barbara City College,no,Controller,169519,29147
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Santa Monica College,no,Chief Director of Business Services,224460,41231
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Santa Rosa Junior College,no,"Director, Finance",189276,33681
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Shasta College,no,Director of Business Services,133090,17044
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Sierra College,no,Director of Finance,173727,31692
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Solano Community College*,no,Director of Fiscal Services,118885,25190
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Southwestern College,no,Executive Director of Fiscal Services,133148,22465
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Taft College,no,Executive Director of Fiscal Services,173646,22465
+11,acct,Director of Accounting / Controller,Directors & staff,Single-college,Victor Valley College,no,"Director, Fiscal Services",180744,37558
+12,fac,Facilities Director,Directors & staff,Multi-college,Chabot-Las Positas CCD,no,"Director, Maintenance & Operations",191691,56612
+12,fac,Facilities Director,Directors & staff,Multi-college,Coast CCD,no,"Senior Director, Facilities Planning",190885,21400
+12,fac,Facilities Director,Directors & staff,Multi-college,Contra Costa CCD,no,Director of Maintenance and Operations (M7),168720,56809
+12,fac,Facilities Director,Directors & staff,Multi-college,Foothill-De Anza CCD,no,"Director, College Operations",218328,76989
+12,fac,Facilities Director,Directors & staff,Multi-college,Grossmont-Cuyamaca CCD,no,"Director, District/ Campus Facilities, Operations & Maintenance",152487,18425
+12,fac,Facilities Director,Directors & staff,Multi-college,Kern CCD,no,"Associate Vice Chancellor, Construction & Facilities Planning",254739,22910
+12,fac,Facilities Director,Directors & staff,Multi-college,Los Angeles CCD,no,"Vice Chancellor, Chief Facilities Executive-C1002",361705,50746
+12,fac,Facilities Director,Directors & staff,Multi-college,Los Rios CCD,no,"Associate Vice Chancellor, Facilities Management",237789,17436
+12,fac,Facilities Director,Directors & staff,Multi-college,North Orange County CCD,no,"District Director, Facilities Planning and Construction",210308,33454
+12,fac,Facilities Director,Directors & staff,Multi-college,Peralta CCD,no,Director of Facilities & Operations,184004,56040
+12,fac,Facilities Director,Directors & staff,Multi-college,Rancho Santiago CCD,no,Director of Physical Plant and Facilities,180873,47276
+12,fac,Facilities Director,Directors & staff,Multi-college,Riverside CCD,no,"Director, Facilities Maintenance and Operations",188891,38810
+12,fac,Facilities Director,Directors & staff,Multi-college,San Bernardino CCD,no,"Director, Facilities, Maintenance & Operations",182316,18979
+12,fac,Facilities Director,Directors & staff,Multi-college,San Diego CCD,no,Regional Facilities Officer,121334,24961
+12,fac,Facilities Director,Directors & staff,Multi-college,San Jose/ Evergreen CCD,no,"Associate Vice Chancellor, Physical Plant Development and Operations",320474,55141
+12,fac,Facilities Director,Directors & staff,Multi-college,San Mateo County CCD,no,Director of Maintenance and Operations,233736,29661
+12,fac,Facilities Director,Directors & staff,Multi-college,South Orange County CCD,no,Director of Facilities Planning,257436,31225
+12,fac,Facilities Director,Directors & staff,Multi-college,State Center CCD,no,District Director of Maintenance & Transportation,148966,16559
+12,fac,Facilities Director,Directors & staff,Multi-college,Ventura County CCD,no,"Director of Facilities, Maintenance & Operations",168689,33243
+12,fac,Facilities Director,Directors & staff,Multi-college,West Hills CCD,no,Director of Maintenance & Operations,171189,21951
+12,fac,Facilities Director,Directors & staff,Multi-college,West Valley-Mission CCD,no,"Director, Facilities Maintenance",163592,30240
+12,fac,Facilities Director,Directors & staff,Multi-college,Yosemite CCD,yes,"Senior Director of Facilities Planning, Maintenance & Transportation",209844,29199
+12,fac,Facilities Director,Directors & staff,Multi-college,Yuba CCD,no,Director of Maintenance & Operations,168992,28785
+12,fac,Facilities Director,Directors & staff,Single-college,Allan Hancock College,no,"Director, Facilities",176527,9236
+12,fac,Facilities Director,Directors & staff,Single-college,Antelope Valley College,no,"Director, Maintenance & Operations",140426,17500
+12,fac,Facilities Director,Directors & staff,Single-college,Barstow Community College,no,"Director, Maintenance & Operations",150875,20500
+12,fac,Facilities Director,Directors & staff,Single-college,Butte College,no,Director of Facilities Planning & Management,193210,22905
+12,fac,Facilities Director,Directors & staff,Single-college,Cabrillo College,no,"Director, Facilities Planning & Plant Operations",177832,43713
+12,fac,Facilities Director,Directors & staff,Single-college,Cerritos College,no,"Executive Director, Facilities and Construction",195660,25142
+12,fac,Facilities Director,Directors & staff,Single-college,Chaffey College,no,"Associate Superintendent, Administrative Services and Emergency Operations",298812,31527
+12,fac,Facilities Director,Directors & staff,Single-college,Citrus College,no,Director of Facilities & Construction,181078,23810
+12,fac,Facilities Director,Directors & staff,Single-college,City College of San Francisco,no,Associate Vice Chancellor of Facilities,238504,29350
+12,fac,Facilities Director,Directors & staff,Single-college,College of Marin,no,"Director of Facilities Planning, Maintenance & Operations",180744,91879
+12,fac,Facilities Director,Directors & staff,Single-college,College of the Canyons,no,"Associate Vice President, Facilities and Operations",201660,16903
+12,fac,Facilities Director,Directors & staff,Single-college,College of the Desert,no,"Director, Maintenance & Operations",146579,19200
+12,fac,Facilities Director,Directors & staff,Single-college,College of the Redwoods,no,Director - Maintenance & Operation,165360,24500
+12,fac,Facilities Director,Directors & staff,Single-college,College of the Sequoias,no,"Dean, Facilities & Facilities Planning",219391,20385
+12,fac,Facilities Director,Directors & staff,Single-college,College of the Siskiyous,no,"Director, Facilities",109312,23875
+12,fac,Facilities Director,Directors & staff,Single-college,Compton CCD,no,Chief Facilities Officer,165817,17000
+12,fac,Facilities Director,Directors & staff,Single-college,Copper Mountain College,no,Director of Facilities and Operations,136555,27940
+12,fac,Facilities Director,Directors & staff,Single-college,Cuesta College,no,"Director of Facilities Services, Planning & Capital Projects",175140,12900
+12,fac,Facilities Director,Directors & staff,Single-college,El Camino College,no,"Director of Facilities Planning, and Services",200580,18125
+12,fac,Facilities Director,Directors & staff,Single-college,Feather River College,no,Director of Facilities/ IT,121210,16043
+12,fac,Facilities Director,Directors & staff,Single-college,Gavilan College,no,Director of Facilities Services,154061,28500
+12,fac,Facilities Director,Directors & staff,Single-college,Glendale CCD,no,"Executive Director, Facilities Ops, Devel &Planning",164232,51330
+12,fac,Facilities Director,Directors & staff,Single-college,Hartnell College,no,"Executive Director of Facilities, Planning and Construction",219778,49002
+12,fac,Facilities Director,Directors & staff,Single-college,Imperial Valley College,no,Director of Maintenance & Operations,156016,20853
+12,fac,Facilities Director,Directors & staff,Single-college,Lake Tahoe College,no,Director of Maintenance & Operations,107972,22030
+12,fac,Facilities Director,Directors & staff,Single-college,Lassen College,no,Director of Facilities and Operations,161950,22793
+12,fac,Facilities Director,Directors & staff,Single-college,Long Beach City College,no,"Senior Director, Facilities Plan, Constructions, & Operations",184980,32562
+12,fac,Facilities Director,Directors & staff,Single-college,Mendocino College,no,"Director of Facilities Planning, Operations, and Sustainability",170174,23100
+12,fac,Facilities Director,Directors & staff,Single-college,Merced College,no,"Senior Director, Capital Projects and Facilities",198550,30271
+12,fac,Facilities Director,Directors & staff,Single-college,Monterey Peninsula College,no,Director of Facilities,149856,36624
+12,fac,Facilities Director,Directors & staff,Single-college,Mt. San Antonio College,no,"Executive Director, Facilities Planning & Management",235092,29032
+12,fac,Facilities Director,Directors & staff,Single-college,Mt. San Jacinto College,no,District Maintenance & Operations Supervisor,161590,12365
+12,fac,Facilities Director,Directors & staff,Single-college,Napa Valley College,no,"Director, Facilities Services",163104,14789
+12,fac,Facilities Director,Directors & staff,Single-college,Ohlone Community College District,no,"Director, Campus Development, Maintenance, and Operations",193433,18384
+12,fac,Facilities Director,Directors & staff,Single-college,Palo Verde College,no,Director of Facilities and Operations,149151,25945
+12,fac,Facilities Director,Directors & staff,Single-college,Palomar College,no,"Director, Facilities",285812,31246
+12,fac,Facilities Director,Directors & staff,Single-college,College of the Redwoods,no,"Director, Facilities & Maintenance",94786,15000
+12,fac,Facilities Director,Directors & staff,Single-college,Rio Hondo College,no,Director of Facilities Services,176162,39233
+12,fac,Facilities Director,Directors & staff,Single-college,San Joaquin Delta College,no,"Director of Facilities, Planning & Management",161752,
+12,fac,Facilities Director,Directors & staff,Single-college,Santa Barbara City College,no,"Director, Facilities",149831,29147
+12,fac,Facilities Director,Directors & staff,Single-college,Santa Monica College,no,Director of Facilities Maintenance & Operations,175872,41231
+12,fac,Facilities Director,Directors & staff,Single-college,Santa Rosa Junior College,no,"Manager, Facilities & Grounds",180156,33681
+12,fac,Facilities Director,Directors & staff,Single-college,Shasta College,no,Director of Physical Plant,133090,17044
+12,fac,Facilities Director,Directors & staff,Single-college,Sierra College,no,"Director, Facilities Development and Construction Mgt",173727,31692
+12,fac,Facilities Director,Directors & staff,Single-college,Solano Community College*,no,Director of Facilities,108405,25190
+12,fac,Facilities Director,Directors & staff,Single-college,Southwestern College,no,Director of Facilities & Planning,120770,22465
+12,fac,Facilities Director,Directors & staff,Single-college,Taft College,no,Director of Facilities & Planning,173646,22465
+12,fac,Facilities Director,Directors & staff,Single-college,Victor Valley College,no,Director of Maintenance & Operations,180744,37558
+13,it,IT Director,Directors & staff,Multi-college,Chabot-Las Positas CCD,no,Chief Technology Officer,294470,56612
+13,it,IT Director,Directors & staff,Multi-college,Coast CCD,no,Chief Information Technology Officer,251578,21400
+13,it,IT Director,Directors & staff,Multi-college,Contra Costa CCD,no,Director of Information Technology (M10),195684,53227
+13,it,IT Director,Directors & staff,Multi-college,Foothill-De Anza CCD,no,"VC, Technology",312488,104200
+13,it,IT Director,Directors & staff,Multi-college,Grossmont-Cuyamaca CCD,no,"Associate Vice Chancellor, Technology",221016,18425
+13,it,IT Director,Directors & staff,Multi-college,Kern CCD,no,Chief Information Officer,294892,22910
+13,it,IT Director,Directors & staff,Multi-college,Los Angeles CCD,no,Vice Chancellor/Chief Information Officer C1005,361705,50746
+13,it,IT Director,Directors & staff,Multi-college,Los Rios CCD,no,"Associate Vice Chancellor, Information Technology",237789,17436
+13,it,IT Director,Directors & staff,Multi-college,North Orange County CCD,no,Vice Chancellor Education Services & Technology,337215,33454
+13,it,IT Director,Directors & staff,Multi-college,Peralta CCD,no,Chief Technology & Information Systems Officer,268928,56040
+13,it,IT Director,Directors & staff,Multi-college,Rancho Santiago CCD,no,"Assistant Vice Chancellor, Information Technologies Services",262586,47276
+13,it,IT Director,Directors & staff,Multi-college,Riverside CCD,no,"Associate VC, Information Technology & Learning Services",236667,32841
+13,it,IT Director,Directors & staff,Multi-college,San Bernardino CCD,no,Chief Technology Officer,256538,18979
+13,it,IT Director,Directors & staff,Multi-college,San Diego CCD,no,"Director, Information Tech",217770,24961
+13,it,IT Director,Directors & staff,Multi-college,San Jose/ Evergreen CCD,no,"Associate Vice Chancellor, Information Technology",320474,55141
+13,it,IT Director,Directors & staff,Multi-college,San Mateo County CCD,no,Chief Technology Officer,307488,29661
+13,it,IT Director,Directors & staff,Multi-college,South Orange County CCD,no,Vice Chancellor of Educational and Technology Services,354960,31225
+13,it,IT Director,Directors & staff,Multi-college,State Center CCD,no,District Chief Technology Officer,231096,16559
+13,it,IT Director,Directors & staff,Multi-college,Ventura County CCD,no,"Associate VC, Information Tech",220668,23752
+13,it,IT Director,Directors & staff,Multi-college,West Hills CCD,no,Associate Vice Chancellor,230230,21951
+13,it,IT Director,Directors & staff,Multi-college,West Valley-Mission CCD,no,"Associate Vice Chancellor, Information and Educational Technology",292640,30240
+13,it,IT Director,Directors & staff,Multi-college,Yosemite CCD,yes,Senior Director of Information Technology,209844,29199
+13,it,IT Director,Directors & staff,Multi-college,Yuba CCD,no,Chief Technology Officer,200314,28785
+13,it,IT Director,Directors & staff,Single-college,Allan Hancock College,no,"Executive Director, Information Technology Services",210782,9236
+13,it,IT Director,Directors & staff,Single-college,Antelope Valley College,no,"Executive Director, Information Technology",203060,17500
+13,it,IT Director,Directors & staff,Single-college,Barstow Community College,no,"Executive Director, Information Technology",175337,20500
+13,it,IT Director,Directors & staff,Single-college,Butte College,no,Chief Technology Officer,202992,22905
+13,it,IT Director,Directors & staff,Single-college,Cabrillo College,no,"Director, Information Technology",186723,43713
+13,it,IT Director,Directors & staff,Single-college,Cerritos College,no,"Executive Director, Technical Services",195660,25142
+13,it,IT Director,Directors & staff,Single-college,Chaffey College,no,Chief Technical Officer,244200,31527
+13,it,IT Director,Directors & staff,Single-college,Citrus College,no,Chief Information Services Officer,246648,31256
+13,it,IT Director,Directors & staff,Single-college,City College of San Francisco,no,Associate Vice Chancellor of Information Technology Services,238504,29350
+13,it,IT Director,Directors & staff,Single-college,College of Marin,no,Chief Information Officer/Director of Information Technology,208140,105431
+13,it,IT Director,Directors & staff,Single-college,College of the Canyons,no,"Executive Director, Infrastructure & Informational Technology",179472,27307
+13,it,IT Director,Directors & staff,Single-college,College of the Desert,no,Executive Director of Education Technology,225380,20794
+13,it,IT Director,Directors & staff,Single-college,College of the Redwoods,no,Director of Institutional Research / Information Systems / Institutional Effectiveness,173763,24500
+13,it,IT Director,Directors & staff,Single-college,College of the Sequoias,no,"Dean, Technology Services",219391,20385
+13,it,IT Director,Directors & staff,Single-college,College of the Siskiyous,no,"Director, Information Technology",145189,23875
+13,it,IT Director,Directors & staff,Single-college,Compton CCD,no,Chief Technology Officer,165817,17000
+13,it,IT Director,Directors & staff,Single-college,Copper Mountain College,no,Director of Information Services,136555,27940
+13,it,IT Director,Directors & staff,Single-college,Cuesta College,no,Executive Director of Information Technology,193332,12900
+13,it,IT Director,Directors & staff,Single-college,El Camino College,no,Chief Technology Officer,239472,18125
+13,it,IT Director,Directors & staff,Single-college,Gavilan College,no,Director of Information Technology,186829,28500
+13,it,IT Director,Directors & staff,Single-college,Glendale CCD,no,"Assoc Vice President, Technology & Innovation",213804,51330
+13,it,IT Director,Directors & staff,Single-college,Hartnell College,no,Vice President of Information Technology Resources,249003,49002
+13,it,IT Director,Directors & staff,Single-college,Imperial Valley College,no,Chief Technology Officer,226106,20853
+13,it,IT Director,Directors & staff,Single-college,Lake Tahoe College,no,Director of Information Technology Services,124991,22030
+13,it,IT Director,Directors & staff,Single-college,Lassen College,no,Director of Information Technology,161950,22793
+13,it,IT Director,Directors & staff,Single-college,Long Beach City College,no,"Executive Diretor, System Information & Technology",197078,32562
+13,it,IT Director,Directors & staff,Single-college,Mendocino College,no,Director of Information Technology,170174,23100
+13,it,IT Director,Directors & staff,Single-college,Merced College,no,"Vice President, Technology and Institutional Effectiveness",221723,30271
+13,it,IT Director,Directors & staff,Single-college,Monterey Peninsula College,no,Director of Information Systems,188448,36624
+13,it,IT Director,Directors & staff,Single-college,Mt. San Antonio College,no,Chief Technology Officer,265692,29032
+13,it,IT Director,Directors & staff,Single-college,Mt. San Jacinto College,no,Dean of Information Technology,205782,12365
+13,it,IT Director,Directors & staff,Single-college,Napa Valley College,no,"Director, Institutional Technology Operations",150084,14789
+13,it,IT Director,Directors & staff,Single-college,Ohlone Community College District,no,"Executive Director, Information Technology Services",223920,18384
+13,it,IT Director,Directors & staff,Single-college,Palo Verde College,no,Chief Technology Officer,181294,25945
+13,it,IT Director,Directors & staff,Single-college,Palomar College,no,"Director, Information Services",285812,31246
+13,it,IT Director,Directors & staff,Single-college,College of the Redwoods,no,Manager Institutional Research and Information Technology,136344,15000
+13,it,IT Director,Directors & staff,Single-college,Rio Hondo College,no,"Director, Information Technology",220014,39233
+13,it,IT Director,Directors & staff,Single-college,Santa Barbara City College,no,"Executive Director, Information Technology",191775,24738
+13,it,IT Director,Directors & staff,Single-college,Santa Monica College,no,Chief Director of Information Technology,224460,41231
+13,it,IT Director,Directors & staff,Single-college,Santa Rosa Junior College,no,"Senior Director, Information Technology",236376,33681
+13,it,IT Director,Directors & staff,Single-college,Shasta College,no,Associate Vice President of Information Services and Technology,172722,17044
+13,it,IT Director,Directors & staff,Single-college,Sierra College,no,Chief Technology Officer,191534,31692
+13,it,IT Director,Directors & staff,Single-college,Solano Community College*,no,Chief Information System Officer,108405,25190
+13,it,IT Director,Directors & staff,Single-college,Southwestern College,no,Executive Director of Information Services,126808,22465
+13,it,IT Director,Directors & staff,Single-college,Taft College,no,Executive Director of Information Services,191445,22465
+14,research,Research / IE Officer,Directors & staff,Multi-college,Chabot-Las Positas CCD,no,"Director of Research, Planning, and Institutional Effectiveness",191691,56612
+14,research,Research / IE Officer,Directors & staff,Multi-college,Coast CCD,no,"District Director, Institutional Research, Planning and Institutional Effectiveness",217655,21400
+14,research,Research / IE Officer,Directors & staff,Multi-college,Contra Costa CCD,no,"Senior Dean, Research and Planning (M9)",186240,53227
+14,research,Research / IE Officer,Directors & staff,Multi-college,Foothill-De Anza CCD,no,"Executive Director, Institutional Research & Planning",228632,79966
+14,research,Research / IE Officer,Directors & staff,Multi-college,Grossmont-Cuyamaca CCD,no,"Associate Vice Chancellor, Educational Support Services",221016,18425
+14,research,Research / IE Officer,Directors & staff,Multi-college,Kern CCD,no,"Associate Vice Chancellor, Institutional Research and Reporting",254739,22910
+14,research,Research / IE Officer,Directors & staff,Multi-college,Los Rios CCD,no,"Director III, Institutional Research",182216,17436
+14,research,Research / IE Officer,Directors & staff,Multi-college,North Orange County CCD,no,"Director, Institutional Research & Planning",210308,33454
+14,research,Research / IE Officer,Directors & staff,Multi-college,Rancho Santiago CCD,no,"Executive Director, District Research, Planning & Institutional Effectiveness",228943,47276
+14,research,Research / IE Officer,Directors & staff,Multi-college,Riverside CCD,no,"Dean, Institutional Research, Planning, and Effectiveness",203125,29910
+14,research,Research / IE Officer,Directors & staff,Multi-college,San Bernardino CCD,no,Executive Director Research Planning & Institutional Effectiveness,244322,18979
+14,research,Research / IE Officer,Directors & staff,Multi-college,San Jose/ Evergreen CCD,no,"Vice Chancellor, Educational Services",347160,55141
+14,research,Research / IE Officer,Directors & staff,Multi-college,San Mateo County CCD,no,"Dean of Planning, Research, Innovation & Effectiveness",244800,29661
+14,research,Research / IE Officer,Directors & staff,Multi-college,South Orange County CCD,no,"District Director of Research, Planning and Data Management",234048,31225
+14,research,Research / IE Officer,Directors & staff,Multi-college,State Center CCD,no,"Executive Director, Research & Institutional Effectiveness",181070,16559
+14,research,Research / IE Officer,Directors & staff,Multi-college,Ventura County CCD,no,Vice Chancellor of Institutional Effectiveness,286273,23752
+14,research,Research / IE Officer,Directors & staff,Multi-college,West Hills CCD,no,"Director of Accreditation, Research and Institutional Planning",171189,21951
+14,research,Research / IE Officer,Directors & staff,Multi-college,West Valley-Mission CCD,no,"Dean, Institutional Effectivness and Research",209411,30240
+14,research,Research / IE Officer,Directors & staff,Multi-college,Yosemite CCD,yes,Senior Director of Institutional Research,209844,29199
+14,research,Research / IE Officer,Directors & staff,Multi-college,Yuba CCD,no,Dean of Institutional Effectiveness,142754,28785
+14,research,Research / IE Officer,Directors & staff,Single-college,Allan Hancock College,no,Executive Director Institutional Effectiveness,210872,9236
+14,research,Research / IE Officer,Directors & staff,Single-college,Antelope Valley College,no,"Dean, Institutional Effectiveness Research & Planning",203060,17500
+14,research,Research / IE Officer,Directors & staff,Single-college,Barstow Community College,no,"Executive Director, Research, Development & Planning",175337,20500
+14,research,Research / IE Officer,Directors & staff,Single-college,Butte College,no,"Director, Institutional Research",183900,22905
+14,research,Research / IE Officer,Directors & staff,Single-college,Cabrillo College,no,"Dean, Research, Planning & Institutional Effectiveness",196060,43713
+14,research,Research / IE Officer,Directors & staff,Single-college,Cerritos College,no,"Dean Institutional Research, Policy and Grants",195660,25142
+14,research,Research / IE Officer,Directors & staff,Single-college,Chaffey College,no,"Executive Director, Institutional Research, Policy and Grants",226908,31527
+14,research,Research / IE Officer,Directors & staff,Single-college,Citrus College,no,"Director of Institutional Research, Planning and Effectiveness",234305,29854
+14,research,Research / IE Officer,Directors & staff,Single-college,City College of San Francisco,no,"Sr. Director, Institutional Effectiveness",228233,29350
+14,research,Research / IE Officer,Directors & staff,Single-college,College of Marin,no,Director Institutional Effectiveness,180744,86999
+14,research,Research / IE Officer,Directors & staff,Single-college,College of the Canyons,no,"Assoc VP, Institutional Research, Planning & Effectiveness",239952,29887
+14,research,Research / IE Officer,Directors & staff,Single-college,College of the Desert,no,"DIRECTOR, INSTITUTIONAL RESEARCH",197208,20794
+14,research,Research / IE Officer,Directors & staff,Single-college,College of the Sequoias,no,"Dean, Planning, Research & Institutional Effectiveness",219391,20385
+14,research,Research / IE Officer,Directors & staff,Single-college,College of the Siskiyous,no,"Director, Planning, Assessment & Research",105187,23875
+14,research,Research / IE Officer,Directors & staff,Single-college,Compton CCD,no,"Dean, Institutional Effectiveness",165817,17000
+14,research,Research / IE Officer,Directors & staff,Single-college,Copper Mountain College,no,"Dean of Planning, Research and Institutional Effectiveness",172833,27940
+14,research,Research / IE Officer,Directors & staff,Single-college,El Camino College,no,Director of Institutional Research & Planning,174576,18125
+14,research,Research / IE Officer,Directors & staff,Single-college,Feather River College,no,Director of Institutional Research & Planning,105609,16043
+14,research,Research / IE Officer,Directors & staff,Single-college,Gavilan College,no,Director of Institutional Research & Planning,154057,28500
+14,research,Research / IE Officer,Directors & staff,Single-college,Glendale CCD,no,"Assoc Dean, Research & Institutional Effectiveness",148764,51330
+14,research,Research / IE Officer,Directors & staff,Single-college,Hartnell College,no,"Dean of Institutional Planning, Research and Effectiveness",193804,49002
+14,research,Research / IE Officer,Directors & staff,Single-college,Imperial Valley College,no,"Associate Dean, Institutional Effecitveness and Research",201046,20853
+14,research,Research / IE Officer,Directors & staff,Single-college,Lake Tahoe College,no,Director of Institutional Effectiveness,124991,22030
+14,research,Research / IE Officer,Directors & staff,Single-college,Lassen College,no,Director of Institutional Effectiveness,171442,22793
+14,research,Research / IE Officer,Directors & staff,Single-college,Long Beach City College,no,"Dean, Institutional Effectiveness",184980,32562
+14,research,Research / IE Officer,Directors & staff,Single-college,Mendocino College,no,"Director of Institutional Effectiveness, Research and Grants",154557,23100
+14,research,Research / IE Officer,Directors & staff,Single-college,Merced College,no,"Director, Institutional Effectiveness",151089,30271
+14,research,Research / IE Officer,Directors & staff,Single-college,Monterey Peninsula College,no,"Dean of Planning, Research and Institutional Effectiveness",178764,36624
+14,research,Research / IE Officer,Directors & staff,Single-college,Mt. San Antonio College,no,"Director, Research & Institutional Effectiveness",212676,29032
+14,research,Research / IE Officer,Directors & staff,Single-college,Mt. San Jacinto College,no,"Vice President of Institutional Effectiveness, Planning",264912,12365
+14,research,Research / IE Officer,Directors & staff,Single-college,Napa Valley College,no,"Dean, Research, Planning and Institutional Effectiveness",163104,14789
+14,research,Research / IE Officer,Directors & staff,Single-college,Ohlone Community College District,no,"Executive Dean, Research & Planning",223920,18384
+14,research,Research / IE Officer,Directors & staff,Single-college,Palo Verde College,no,"Dean, Research, Planning, & Institutional Effectivness",181294,25945
+14,research,Research / IE Officer,Directors & staff,Single-college,Palomar College,no,"Senior Director, Research, Planning, Institutional Effectiveness, and Grants",285812,31246
+14,research,Research / IE Officer,Directors & staff,Single-college,Rio Hondo College,no,"Executive Dean, Academic Affairs/Institutional Effectiveness",231309,39233
+14,research,Research / IE Officer,Directors & staff,Single-college,San Joaquin Delta College,no,"Associate Dean, Institutional Research & Effectiveness",131379,21990
+14,research,Research / IE Officer,Directors & staff,Single-college,Santa Barbara City College,no,"Senior, Director of Institutional Assessment, Research & Planning",191775,29147
+14,research,Research / IE Officer,Directors & staff,Single-college,Santa Monica College,no,"Dean, Institutional Research",201075,41231
+14,research,Research / IE Officer,Directors & staff,Single-college,Santa Rosa Junior College,no,"Senior Director, Institutional Effectiveness, Research & Planning",187872,22732
+14,research,Research / IE Officer,Directors & staff,Single-college,Shasta College,no,Director of Institutional Research,121260,17044
+14,research,Research / IE Officer,Directors & staff,Single-college,Sierra College,no,"Dean - Planning, Research & Resource Development",178183,31692
+14,research,Research / IE Officer,Directors & staff,Single-college,Solano Community College*,no,"Director, Research & Planning",126125,25190
+14,research,Research / IE Officer,Directors & staff,Single-college,Southwestern College,no,Executive Director of Institutional Research and Planning,126808,22465
+14,research,Research / IE Officer,Directors & staff,Single-college,Taft College,no,Executive Director of Institutional Research and Planning,232702,22465
+14,research,Research / IE Officer,Directors & staff,Single-college,Victor Valley College,no,"Exec Dean, Institutional Effectiveness",199272,37558
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,Chabot-Las Positas CCD,no,"Executive Director, Foundation",191691,56612
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,Contra Costa CCD,no,Director of College Advancement (M6),160596,53227
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,Foothill-De Anza CCD,no,"Executive Director, FHDA Foundation",228632,79966
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,Kern CCD,no,Executive Director of the BC Foundation,220053,22910
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,Los Angeles CCD,no,Chief Advancement Officer C1017,266383,50746
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,Los Rios CCD,no,Chief Advancement Officer,278213,17436
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,North Orange County CCD,no,"Executive Director, College Foundation/ Community Relations",189538,33454
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,Rancho Santiago CCD,no,Executive Director College Advancement,228943,47276
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,Riverside CCD,no,"Executive Director, RCCD Foundation",228554,
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,San Bernardino CCD,no,Director of Institutional Advancement,182316,18979
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,San Jose/ Evergreen CCD,no,"Executive Director, District Foundation",223960,55141
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,San Mateo County CCD,no,"Executive Director, Foundation",257448,29661
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,South Orange County CCD,no,Executive Director of College Foundation,272472,31225
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,State Center CCD,no,Executive Director of SCCC Foundation,181070,16559
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,Ventura County CCD,no,"Associate VC, Strategic Partnerships, Enrollment, and Advancement",220668,23752
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,West Hills CCD,no,Executive Director of the WHC Foundation,175469,21951
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,West Valley-Mission CCD,no,"Executive Director, Advancement",236928,30240
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,Yosemite CCD,yes,Executive Director of the MJC Foundation,181188,29199
+15,adv,Advancement / Foundation,Directors & staff,Multi-college,Yuba CCD,no,Executive Director of Advancement,153277,24273
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Allan Hancock College,no,"Executive Director, College Advancement",210782,9236
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Butte College,no,"Executive Director, Foundation",202992,
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Cerritos College,no,"Director, Alumni and Community Outreach",156648,25142
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Chaffey College,no,"Director, Foundation and Community/Alumi Partnerships",200520,31527
+15,adv,Advancement / Foundation,Directors & staff,Single-college,City College of San Francisco,no,AVC Institutional Advancement and Effectiveness,238504,29350
+15,adv,Advancement / Foundation,Directors & staff,Single-college,College of Marin,no,Director of Advancement,180744,82303
+15,adv,Advancement / Foundation,Directors & staff,Single-college,College of the Canyons,no,"Executive Director, Foundation",169080,13507
+15,adv,Advancement / Foundation,Directors & staff,Single-college,College of the Redwoods,no,Executive Director of College Advancement,177050,24500
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Copper Mountain College,no,Exec Director of the Foundation,136555,27940
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Cuesta College,no,"Executive Director, Foundation/Institutional Advancement",193332,12360
+15,adv,Advancement / Foundation,Directors & staff,Single-college,El Camino College,no,"Executive Director, Foundation",232476,18125
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Glendale CCD,no,"Executive Director, College Foundation",164232,51330
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Hartnell College,no,Vice President of Advancement and Development,249003,49002
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Lake Tahoe College,no,Executive Director of Foundation & College Partnerships,113371,22030
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Mendocino College,no,"Executive Director-Mendocino College Foundation, Inc.",154557,23100
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Merced College,no,"Vice President, External Relations/Executive Director of the Foundation",221723,30271
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Monterey Peninsula College,no,"Vice President, Advancement",216492,36624
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Mt. San Antonio College,no,"Associate Vice President, External Affairs and Advancement",265692,29032
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Mt. San Jacinto College,no,Diretor Foundation,161590,12365
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Napa Valley College,no,"Director, Enterprise and Auxiliary Services",147936,14789
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Ohlone Community College District,no,"Executive Director, College Foundation, Community Relations and Marketing",223920,18384
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Palo Verde College,no,Assistant Superintendent/ VP of Administrative Services and College Advancement,231382,25945
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Palomar College,no,"Director, Development/Executive Director for the Foundation",265322,31246
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Santa Monica College,no,"Dean, SMC Foundation/Institutional Advancement",201075,41231
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Santa Rosa Junior College,no,"Executive Director, Foundation",223332,22732
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Taft College,no,Not applicable,165377,
+15,adv,Advancement / Foundation,Directors & staff,Single-college,Victor Valley College,no,Foundation Executive Director,180744,
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,Chabot-Las Positas CCD,no,"Director of Public Relations, Marketing and Governmental Relations",221496,56612
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,Contra Costa CCD,no,"Director, Communications & Community Relations (M9)",186240,56809
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,Foothill-De Anza CCD,no,"Associate VP, External Relations",236863,82345
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,Grossmont-Cuyamaca CCD,no,"Director, Public Information, Government Relations, and Community Relations",193212,18425
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,Kern CCD,no,"Associate Vice Chancellor, Public Affairs and Development",254739,22910
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,Los Angeles CCD,no,Director of Communications & Marketing,217990,50746
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,Los Rios CCD,no,Chief Strategy & Communication Officer,278213,17436
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,North Orange County CCD,no,"District Director, Public & Governmental Affairs",189538,33454
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,Peralta CCD,no,Exec. Dir. of Public Information & Communications,184004,56040
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,Rancho Santiago CCD,no,Chief Communications Officer,228943,47276
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,Riverside CCD,no,"Executive Director, External Relations and Strategic Communications",203125,32842
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,San Bernardino CCD,no,"Associate Vice Chancellor, Government Relations & Strategic Communications",283391,18979
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,San Diego CCD,no,"Director, Communications & Public Relations",178683,24961
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,San Jose/ Evergreen CCD,no,Marketing and Public Information Officer,223960,55141
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,San Mateo County CCD,no,"Executive Director, Community & Government Relations",257448,29661
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,South Orange County CCD,no,Chief Communications Officer,234048,31225
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,State Center CCD,no,Executive Director of Strategic Communications,172447,16559
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,Ventura County CCD,no,"Director, Public Affairs & Marketing",190623,23752
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,West Hills CCD,no,Director of Marketing,171189,21951
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,West Valley-Mission CCD,no,"Associate Vice Chancellor, Governmental Relations and Public Communications",292640,30240
+16,mkt,Marketing / PR Director,Directors & staff,Multi-college,Yosemite CCD,yes,Director of Strategic Initiatives,165756,29199
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Allan Hancock College,no,"Director, Public Affairs & Communications",166392,9236
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Antelope Valley College,no,"Executive Director, Marketing & Public Information",203060,17500
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Barstow Community College,no,"Director, Public Relations, Communications & Marketing",114470,20500
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Butte College,no,"Director, Marketing and Advertising",166705,22905
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Cabrillo College,no,"Director, Marketing & Communications",161299,43713
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Cerritos College,no,"Director, Marketing & Public Relations",156648,25142
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Chaffey College,no,"Director, Marketing & Public Relations",181656,31527
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Citrus College,no,"Exec. Director, Communication and External Relations",215621,27732
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,College of Marin,no,Director of Marketing & Communications,134832,70033
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,College of the Canyons,no,"Director of District Marketing, Creative Media, and Content Strategy",147648,16093
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,College of the Desert,no,Public Information Officer,169035,20794
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,College of the Redwoods,no,Director - Marketing Communications and Public Affairs,165360,24500
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,College of the Sequoias,no,"Director, Marketing & Public Relations",189181,20385
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,College of the Siskiyous,no,Director Community Relations & College Foundation,83154,23875
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Compton CCD,no,Director of Community Relations,165817,17000
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Cuesta College,no,Associate Director of Marketing & Communications,136824,12900
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,El Camino College,no,Executive Director of Marketing and Communications,174576,18125
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Gavilan College,no,Director of Public Information,145057,28500
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Glendale CCD,no,"Executive Director, Communications & Governance Relations",164232,51330
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Hartnell College,no,Director of Communications and Marketing,160800,49002
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Imperial Valley College,no,Communications and Government Relations Officer,156016,20853
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Lake Tahoe College,no,Public Information Officer,113371,22030
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Long Beach City College,no,"Executive Director, Public Affairs and Marketing",184980,32562
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Mendocino College,no,Director of Community Relations & Communication,154557,23100
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Merced College,no,"Director, Communications & External Relations",151089,30271
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Monterey Peninsula College,no,Director of Marketing & Communications,126300,36624
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Mt. San Antonio College,no,"Director, Marketing & Communication",212676,29032
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Mt. San Jacinto College,no,Director of Public Information,161590,12365
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Napa Valley College,no,"Director, Public Affairs and Communications",147936,14789
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Ohlone Community College District,no,"Director, Communications, Marketing, & Public Relations",167099,18384
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Palo Verde College,no,Director of Marketing & Advancement Services,135285,25945
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Palomar College,no,"Director, Communications, Marketing, and Public Affairs",234520,31246
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,College of the Redwoods,no,Communications & Marketing Manager/ Public Relations,91998,15000
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Rio Hondo College,no,"Director, Marketing & Communications",176162,39233
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,San Joaquin Delta College,no,"Director Marketing, Communications & Outreach",137750,
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Santa Barbara City College,no,Executive Director - Public Affairs and Communications,191775,29147
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Santa Monica College,no,"Senior Director, Government Relations/ Institutional Communications",281170,41231
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Santa Rosa Junior College,no,"Director, District and Community Relations",150444,22732
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Shasta College,no,"Director of Marketing, Communications and Public Relations",121260,17044
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Sierra College,no,Director of Marketing & Community Relations,173727,31692
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Southwestern College,no,"Executive Director, Marketing & Community Relations",126808,22465
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Taft College,no,"Executive Director, Marketing & Community Relations",165377,22465
+16,mkt,Marketing / PR Director,Directors & staff,Single-college,Victor Valley College,no,"Director, Marketing",180744,37558
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,Contra Costa CCD,no,Senior Dean (M9),186240,53227
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,Foothill-De Anza CCD,no,"Associate Dean, Learning Communities",165444,61706
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,Grossmont-Cuyamaca CCD,no,Dean,185402,18425
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,Kern CCD,no,Dean of Institutional Effectiveness,220053,22910
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,Los Angeles CCD,no,Instructor Special Assignment ISA,176124,50746
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,Los Rios CCD,no,Dean of Learning Resources,182216,17436
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,North Orange County CCD,no,"Dean, Library/Learning Resource and Instructional Support Programs & Services",218619,33454
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,Rancho Santiago CCD,no,"Dean of Institutional Effectiveness, Library & Learning Support Services",245788,47276
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,Riverside CCD,no,"Director, Learning Resource Center",154301,
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,San Bernardino CCD,no,"Dean of Academic Success, Grants & Learning Services",221607,18979
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,San Diego CCD,no,Dean,173824,24961
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,San Jose/ Evergreen CCD,no,"Division Dean, Library & Learning Resources",223960,55141
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,San Mateo County CCD,no,Director of Learning Commons,194556,29661
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,South Orange County CCD,no,Dean of Instructional Support and Teaching Innovations,272472,31225
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,State Center CCD,no,"Dean, Instruction - Library & Learning Resources",199629,16559
+17,lib,Library / Learning Resources,Directors & staff,Multi-college,Yosemite CCD,yes,Director of the Library and Learning Center,147132,29199
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Allan Hancock College,no,"Dean, Academic Affairs",192891,9236
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Antelope Valley College,no,"Director, Learning Center",156443,17500
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Barstow Community College,no,"Associate Dean, Instruction",139912,20500
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Butte College,no,Dean of Instruction,202992,
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Cabrillo College,no,"Director, Library Programs & Services",153618,43713
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Chaffey College,no,"Dean, Instructional Support",226908,31527
+17,lib,Library / Learning Resources,Directors & staff,Single-college,City College of San Francisco,no,Dean of Library & Learning Resources,228233,29350
+17,lib,Library / Learning Resources,Directors & staff,Single-college,College of the Canyons,no,"Dean, Education Technology, Learning Resources and Distance Education",246720,28880
+17,lib,Library / Learning Resources,Directors & staff,Single-college,College of the Redwoods,no,Director - Learning Resource Center / EOPS and CARE Programs,173763,24500
+17,lib,Library / Learning Resources,Directors & staff,Single-college,College of the Sequoias,no,"Director, Learning Resource Center",198757,20385
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Compton CCD,no,Dean of Student Learning,165817,17000
+17,lib,Library / Learning Resources,Directors & staff,Single-college,El Camino College,no,"Dean, Learning Resources",200580,18125
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Glendale CCD,no,Dean Library & Learning Resources,164232,51330
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Hartnell College,no,Director of Academic Affairs - Student Academic Support & Foster and Kinship Care Education,153286,49002
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Imperial Valley College,no,Director of Library & Learning Services,170055,20853
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Lake Tahoe College,no,Director of Library & Learning Services,159438,22030
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Lassen College,no,Director of Academic Resources Center,114578,20357
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Mendocino College,no,Director of Teaching and Learning Success,119041,23100
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Merced College,no,"Director, Student Success & Learning Services",158939,30271
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Mt. San Antonio College,no,"Dean, Library & Learning Resources",227580,29032
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Napa Valley College,no,"Dean, Science, Engineering, Mathematics and Learning Support",155340,14789
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Palo Verde College,no,Academic Achievement Center/Title V Director,135285,25945
+17,lib,Library / Learning Resources,Directors & staff,Single-college,College of the Redwoods,no,"Director, Library and Academic Support Center",96616,
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Rio Hondo College,no,"Dean, Library & Learning  Support Services",220014,39233
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Santa Barbara City College,no,"Dean, Distance Education, Faculty Resource Center, Learning Support Services, Library",191775,29147
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Santa Monica College,no,"Director, Library and Information Services",174133,41231
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Santa Rosa Junior College,no,"Dean, Learning Resources &  Educational Technology",214140,33681
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Shasta College,no,"Executive Dean of Learning Services, Educational Technology, and Research",172722,17044
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Sierra College,no,Dean - Library and Learning Resources Center,178183,31692
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Southwestern College,no,Research & Instruction Librarian,140824,22465
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Taft College,no,Research & Instruction Librarian,140824,22465
+17,lib,Library / Learning Resources,Directors & staff,Single-college,Victor Valley College,no,Dean of Instruction,199272,37558
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Chabot-Las Positas CCD,no,"Director, Financial Aid",165877,56612
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Coast CCD,no,"Director, Financial Aid",188023,21400
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Contra Costa CCD,no,District Financial Aid Director (M8),177264,56809
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Foothill-De Anza CCD,no,"Director, Financial Aid",198185,71167
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Grossmont-Cuyamaca CCD,no,"Director, Financial Aid",133311,18425
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Kern CCD,no,"Director, Financial Aid",190090,22910
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Los Angeles CCD,no,Financial Aid Manager C1125 (10 jobs),173343,50746
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Los Rios CCD,no,"Director V, Financial Aid",148226,17436
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,North Orange County CCD,no,"Director, Financial Aid",172917,33454
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Peralta CCD,no,College Director of Financial Aid,155695,56040
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Rancho Santiago CCD,no,"Associate Dean, Financial Aid",228943,47276
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Riverside CCD,no,"Director, Student Financial Services",188891,36455
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,San Bernardino CCD,no,"College Director, Financial Aid & Scholarships",173635,18979
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,San Jose/ Evergreen CCD,no,Director of Financial Aid & Scholarship Programs,184875,55141
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,San Mateo County CCD,no,Director of Financial Aid Services,176448,29661
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,South Orange County CCD,no,Director of Financial Aid,212880,31225
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,State Center CCD,no,Director of Financial Aid,172447,16559
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,West Hills CCD,no,Director Financial Aid,171189,21951
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,West Valley-Mission CCD,no,"Manager, Enrollment Services",148206,30240
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Yosemite CCD,yes,Director of Student Financial Services,147132,29199
+18,finaid,Financial Aid Director,Directors & staff,Multi-college,Yuba CCD,no,Director of Financial Aid,115389,28785
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Allan Hancock College,no,"Dean, Student Financial Aid/Dean, Student Services",192891,9236
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Antelope Valley College,no,"Director, Financial Aid",140426,17500
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Barstow Community College,no,"Director, Financial Aid",139912,20500
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Butte College,no,Dean of Student Services,202992,
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Cabrillo College,no,"Director, Financial Aid",161299,1
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Cerritos College,no,"Director, Financial Aid",164580,25142
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Chaffey College,no,"Director, Financial Aid",190860,31527
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Citrus College,no,Director of Financial Aid,183768,24115
+18,finaid,Financial Aid Director,Directors & staff,Single-college,City College of San Francisco,no,"Dean, Fin Aid and Special Progs.",228233,29350
+18,finaid,Financial Aid Director,Directors & staff,Single-college,College of Marin,no,Dean of Enrollment Services,196236,59670
+18,finaid,Financial Aid Director,Directors & staff,Single-college,College of the Canyons,no,"Associate Dean, Student Financial Services",195432,16903
+18,finaid,Financial Aid Director,Directors & staff,Single-college,College of the Desert,no,"Director, Financial Aid",169035,20794
+18,finaid,Financial Aid Director,Directors & staff,Single-college,College of the Redwoods,no,Dean of Enrollment Services,177050,24500
+18,finaid,Financial Aid Director,Directors & staff,Single-college,College of the Sequoias,no,Director of Financial Aid,198757,20385
+18,finaid,Financial Aid Director,Directors & staff,Single-college,College of the Siskiyous,no,"Director, Financial Aid",107229,23875
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Compton CCD,no,Director of Financial Aid,150401,17000
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Cuesta College,no,Associate Dean of Financial Aid & Records,136824,12900
+18,finaid,Financial Aid Director,Directors & staff,Single-college,El Camino College,no,Director Financial Aid,174576,18125
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Feather River College,no,Financial Aid Director,94947,16043
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Gavilan College,no,Director of Financial Aid,145057,28500
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Glendale CCD,no,"Director, Student Financial Aid",148764,51330
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Hartnell College,no,Director of Student Affairs - Financial Aid,160800,49002
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Imperial Valley College,no,Director of Financial Aid,170055,20853
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Lake Tahoe College,no,Director of Financial Aid,110607,22030
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Lassen College,no,Dean of Student Services,128708,22793
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Long Beach City College,no,"Director, Financial Aid",143404,32562
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Mendocino College,no,Director of Financial Aid,154557,23100
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Merced College,no,"Director, Financial Aid",163013,30271
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Monterey Peninsula College,no,"Director, Student Financial Services",126300,36624
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Mt. San Antonio College,no,"Director, Financial Aid",212676,29032
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Mt. San Jacinto College,no,"Director, Financial Aid",161590,12365
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Napa Valley College,no,"Director, Financial Aid",147936,14789
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Ohlone Community College District,no,"Director, Financial Aid",159135,18384
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Palo Verde College,no,Director of Financial Aid,149151,25945
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Palomar College,no,"Associate Dean, Financial Aid, Veterans and Scholarship Services",265322,31246
+18,finaid,Financial Aid Director,Directors & staff,Single-college,College of the Redwoods,no,Dean of Enrollment Services,128357,15000
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Rio Hondo College,no,"Director, Financial Aid & Veterans Services",176162,39233
+18,finaid,Financial Aid Director,Directors & staff,Single-college,San Joaquin Delta College,no,Director of Financial Aid and Scholarships,137750,
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Santa Barbara City College,no,"Director, Financial Aid",149831,29147
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Santa Monica College,no,"Associate Dean,  Financial Aid & Scholarships",182301,41231
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Santa Rosa Junior College,no,"Director, Student Financial Support & Services",194004,33681
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Sierra College,no,Director - Enrollment Services - Financial Aid,173727,31692
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Southwestern College,no,Director of Financial Aid and Scholarships,99357,22465
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Taft College,no,Director of Financial Aid and Scholarships,99357,22465
+18,finaid,Financial Aid Director,Directors & staff,Single-college,Victor Valley College,no,"Director, Student Services (Financial Aid)",172128,37558
+19,wfd,Workforce Development,Directors & staff,Multi-college,Chabot-Las Positas CCD,no,"District Executive Director, Economic Development and Contract Education",256616,56612
+19,wfd,Workforce Development,Directors & staff,Multi-college,Contra Costa CCD,no,Dean (M8),177264,53227
+19,wfd,Workforce Development,Directors & staff,Multi-college,Foothill-De Anza CCD,no,"Associate Vice President, Workforce Development & Career Technical Education (CTE)",236863,82345
+19,wfd,Workforce Development,Directors & staff,Multi-college,Grossmont-Cuyamaca CCD,no,"Director, Community and Workforce Partnerships",133311,18425
+19,wfd,Workforce Development,Directors & staff,Multi-college,Kern CCD,no,"Executive Director, Economic Development & Corp Training",199595,22910
+19,wfd,Workforce Development,Directors & staff,Multi-college,Los Angeles CCD,no,Vice Chancellor of Workforce Development A0038,338115,50746
+19,wfd,Workforce Development,Directors & staff,Multi-college,Los Rios CCD,no,"Associate VP, Workforce & Online",194336,17436
+19,wfd,Workforce Development,Directors & staff,Multi-college,North Orange County CCD,no,"Director, Grants/Economic and Workforce Development",172917,33454
+19,wfd,Workforce Development,Directors & staff,Multi-college,Rancho Santiago CCD,no,"Assistant Vice Chancellor, Economic & Workforce Development",262586,47276
+19,wfd,Workforce Development,Directors & staff,Multi-college,Riverside CCD,no,"Executive Director, Economic Development and Entrepreneurship",203125,
+19,wfd,Workforce Development,Directors & staff,Multi-college,San Bernardino CCD,no,"Executive Director, Economic Development & Corporate Training",244322,18979
+19,wfd,Workforce Development,Directors & staff,Multi-college,San Diego CCD,no,Dean,173824,24961
+19,wfd,Workforce Development,Directors & staff,Multi-college,San Jose/ Evergreen CCD,no,"Vice President, Strategic Partnerships and Workforce Innovation",247209,55141
+19,wfd,Workforce Development,Directors & staff,Multi-college,San Mateo County CCD,no,"Dean, Strategic Partnerships and Workforce Development",244800,29661
+19,wfd,Workforce Development,Directors & staff,Multi-college,South Orange County CCD,no,Director of Economic and Workforce Development,234048,31225
+19,wfd,Workforce Development,Directors & staff,Multi-college,State Center CCD,no,"District Dean, Educational Services",199629,16559
+19,wfd,Workforce Development,Directors & staff,Multi-college,Ventura County CCD,no,"Director of Economic Workforce Development, Grants & Contracts",190623,23752
+19,wfd,Workforce Development,Directors & staff,Multi-college,West Valley-Mission CCD,no,"Program Director II, Student Programs",189715,30240
+19,wfd,Workforce Development,Directors & staff,Multi-college,Yosemite CCD,yes,Director of Community Lifelong Learning & Workforce Development,136688,29199
+19,wfd,Workforce Development,Directors & staff,Single-college,Allan Hancock College,no,"Project Director K-12 partnerships, CWE and Career Development",139351,
+19,wfd,Workforce Development,Directors & staff,Single-college,Antelope Valley College,no,Dean Workforce Development & Community Engagement,203060,17500
+19,wfd,Workforce Development,Directors & staff,Single-college,Barstow Community College,no,"Executive Dean, Strategic Partnerships & Workforce Development",208823,20500
+19,wfd,Workforce Development,Directors & staff,Single-college,Butte College,no,"Director, Contract Education Training & Development",193210,2
+19,wfd,Workforce Development,Directors & staff,Single-college,Cabrillo College,no,"Dean, Career Technical Education & Workforce Development",196060,43713
+19,wfd,Workforce Development,Directors & staff,Single-college,Cerritos College,no,"Director, Economic Development",164580,25142
+19,wfd,Workforce Development,Directors & staff,Single-college,Chaffey College,no,"Associate Superintendent, Business Services and Economic Development",298812,31527
+19,wfd,Workforce Development,Directors & staff,Single-college,Citrus College,no,Dean of Student Affairs,234305,29854
+19,wfd,Workforce Development,Directors & staff,Single-college,City College of San Francisco,no,Interim Senior Director of Workforce Development,218405,29350
+19,wfd,Workforce Development,Directors & staff,Single-college,College of Marin,no,Dean of Workforce Development and Career Education,196236,55015
+19,wfd,Workforce Development,Directors & staff,Single-college,College of the Canyons,no,"Vice President, Economic and Workforce Development",233460,41
+19,wfd,Workforce Development,Directors & staff,Single-college,College of the Redwoods,no,Director - Community Education,173763,24500
+19,wfd,Workforce Development,Directors & staff,Single-college,College of the Sequoias,no,"Director, Training  Resource Center",198757,20385
+19,wfd,Workforce Development,Directors & staff,Single-college,Compton CCD,no,Director of Adult Education and Workforce Development,150401,17000
+19,wfd,Workforce Development,Directors & staff,Single-college,Cuesta College,no,"Director of Workforce, Economic Development and Comm. Programs",162636,12900
+19,wfd,Workforce Development,Directors & staff,Single-college,El Camino College,no,"Dean, Community Advancement & Business Training Center",200580,18125
+19,wfd,Workforce Development,Directors & staff,Single-college,Gavilan College,no,"Director, Educational Partnership and Dual Enrollment",145057,28500
+19,wfd,Workforce Development,Directors & staff,Single-college,Glendale CCD,no,"Dean, Workforce Development",164232,51330
+19,wfd,Workforce Development,Directors & staff,Single-college,Imperial Valley College,no,Associate Dean Economic & Workforce Development and Duan Enrollment,219519,20853
+19,wfd,Workforce Development,Directors & staff,Single-college,Lake Tahoe College,no,Dean of Instruction & Workforce Development,163279,22030
+19,wfd,Workforce Development,Directors & staff,Single-college,Long Beach City College,no,"Chief Operating Officer, College Advancement and Economic Development",197078,32562
+19,wfd,Workforce Development,Directors & staff,Single-college,Mendocino College,no,Dean of Career Education,175753,23100
+19,wfd,Workforce Development,Directors & staff,Single-college,Merced College,no,"Dean, Enterprise and Academic Partnerships",198550,30271
+19,wfd,Workforce Development,Directors & staff,Single-college,Monterey Peninsula College,no,Director of Workforce Development,87588,36624
+19,wfd,Workforce Development,Directors & staff,Single-college,Mt. San Antonio College,no,"Dean, Continuing Education and Workforce Development",227580,29032
+19,wfd,Workforce Development,Directors & staff,Single-college,Napa Valley College,no,"Dean, Career Education and Workforce Development",163104,14789
+19,wfd,Workforce Development,Directors & staff,Single-college,Palomar College,no,"Associate Dean, Instructional",265322,31246
+19,wfd,Workforce Development,Directors & staff,Single-college,College of the Redwoods,no,"Director, Workforce and Community Education",117603,15000
+19,wfd,Workforce Development,Directors & staff,Single-college,Rio Hondo College,no,"Dean, Career and Workforce Education",220014,39233
+19,wfd,Workforce Development,Directors & staff,Single-college,San Joaquin Delta College,no,Associate VP of CTE & Workforce Development,200382,
+19,wfd,Workforce Development,Directors & staff,Single-college,Santa Barbara City College,no,"Dean, Ed Programs (Career Technologies)",191775,29147
+19,wfd,Workforce Development,Directors & staff,Single-college,Santa Monica College,no,"Dean, Academic Affairs",201075,41231
+19,wfd,Workforce Development,Directors & staff,Single-college,Santa Rosa Junior College,no,"Dean, Career Education & Workforce Development",187872,22732
+19,wfd,Workforce Development,Directors & staff,Single-college,Shasta College,no,Associate Vice President of Economic and Workforce Development,172722,17044
+19,wfd,Workforce Development,Directors & staff,Single-college,Sierra College,no,"Program Manager, Workforce Innovation",129638,31692
+19,wfd,Workforce Development,Directors & staff,Single-college,Solano Community College*,no,"Director, Workforce & Economic Development",98300,25190
+19,wfd,Workforce Development,Directors & staff,Single-college,Victor Valley College,no,Executive Director of Instruction,180744,37558
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,Contra Costa CCD,no,Academic/Student Services Manager (M3),138480,53227
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,Foothill-De Anza CCD,no,Supervisor of Student Outreach and CTE Transition,124510,49876
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,Grossmont-Cuyamaca CCD,no,Outreach Coordinator,93075,18425
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,Kern CCD,no,"Director, Outreach Services",190090,22910
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,Los Angeles CCD,no,Student Recruitment Coordinator (5 jobs),108309,50746
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,Los Rios CCD,no,Student Support Supervisor,96682,17436
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,North Orange County CCD,no,Student Services Coordinator,92016,33454
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,Rancho Santiago CCD,no,High School & Community Outreach Specialist,86732,47276
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,Riverside CCD,no,Outreach Services Supervisor,126287,38810
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,San Bernardino CCD,no,"Director, Outreach & Educational Partnerships",173635,18979
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,San Diego CCD,no,Outreach Coordinator,102204,24961
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,San Jose/ Evergreen CCD,no,"Director, Student Outreach and Recruitment",172166,55141
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,San Mateo County CCD,no,College Recruiter,108312,29661
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,South Orange County CCD,no,"Director, Outreach and Strategic Partnerships",193560,31225
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,State Center CCD,no,Director of College Relations & Outreach,164236,16559
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,West Valley-Mission CCD,no,"Program Director I, Student Programs",163592,30240
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,Yosemite CCD,yes,Director of Outreach & Community Partnerships,130824,29199
+20,outreach,Outreach Coordinator,Directors & staff,Multi-college,Yuba CCD,no,Outreach and Recruitment Specialist,69559,28785
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Allan Hancock College,no,"Director, Student Activities and Outreach",147837,9236
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Antelope Valley College,no,"Director, Dual Enrollment & Outreach",130670,17500
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Butte College,no,Dean of Student Services,202992,
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Cabrillo College,no,Outreach & Recruitment Coordinator,87293,43713
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Chaffey College,no,"Director, Outreach, Retention & Dual Enrollment",190860,31527
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Citrus College,no,Director of Outreach,183768,24115
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,City College of San Francisco,no,Dean of Outreach & Community Partnerships,218406,29350
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,College of Marin,no,Director of Student Outreach and Partnerships,134832,56378
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,College of the Canyons,no,"Director, Outreach, Engagement, & Onboarding",132480,11902
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,College of the Desert,no,"DIRECTOR, STUDENT SUCCESS AND OUTREACH",169035,20794
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,College of the Redwoods,no,Advising & Outreach Manager,136074,24500
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,College of the Siskiyous,no,"Director, Outreach & Retention",80732,23875
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Compton CCD,no,Director of Educational Partnership,150401,17000
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Cuesta College,no,Director of Outreach and Enrollment Services,162636,12900
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,El Camino College,no,Director of Outreach & School Relations,156000,18125
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Feather River College,no,"Director of Mareting, Outreach & Communications",84600,16043
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Glendale CCD,no,"Manager, Student Outreach Services",128280,51330
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Imperial Valley College,no,"Director, TRiO",170055,20853
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Lake Tahoe College,no,"Coordinator I, Outreach",74207,22030
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Lassen College,no,Outreach Coordinator,96010,22793
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Merced College,no,"Dean, Student Services",198550,30271
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Mt. San Antonio College,no,"Director, Outreach & Entry Services",169056,29032
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Mt. San Jacinto College,no,Dean of Student Services,205782,12365
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Ohlone Community College District,no,"Interim Director, Outreach & Retention",74260,22220
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Palo Verde College,no,Director of Student Success & Equity,149151,25945
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Palomar College,no,"Manager, Office of Student Recruitment",162027,31246
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Rio Hondo College,no,"Director, Student Success and Partnerships",176162,39233
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,San Joaquin Delta College,no,Student and Community Outreach Manager,111194,
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Santa Barbara City College,no,Student Success Coordinator,93711,29147
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Santa Monica College,no,"Dean, Community & Academic Relations",201075,41231
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Santa Rosa Junior College,no,"Director, Student Outreach, Onboarding & International Student Program",150444,22732
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Sierra College,no,Outreach Manager,129638,31692
+20,outreach,Outreach Coordinator,Directors & staff,Single-college,Victor Valley College,no,"Director, Student Services, Outreach and Student Success and Support Program",172128,37558
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Chabot-Las Positas CCD,no,Executive Assistant to Chancellor/Coordinator,133664,56612
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Coast CCD,no,"Director, Chancellor's Office Operations & Government Relations",202339,21400
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Contra Costa CCD,no,Senior Executive Assistant (65),102276,53227
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Foothill-De Anza CCD,no,Assistant to the Chancellor,125626,65777
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Grossmont-Cuyamaca CCD,no,Administrative Director to the Chancellor and Governing Board Operations,168912,18425
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Kern CCD,no,"Executive Assistant, Chancellor's Office",141848,22910
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Los Angeles CCD,no,Executive Assistant to the Chancellor,152082,50746
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Los Rios CCD,no,Confidential Chancellor's Executive Officer,154008,17856
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,NOCCCD,no,Executive Assistant III / Chancellor's Office,108084,33454
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Peralta CCD,no,Executive Assistant/ Chancellor's Office,118116,47748
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Rancho Santiago CCD,no,Executive Assistant to the Chancellor,160618,47276
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Riverside CCD,no,"Executive Administrative Assistant, Office of the Chancellor/Board of Trustees",114600,38810
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,San Bernardino CCD,no,Administrative Officer to the Chancellor,128274,18979
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,San Diego CCD,no,Executive Assistant to the Chancellor,123586,24961
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,San Jose/ Evergreen CCD,no,Chancellor's Office Supervisor,151468,55141
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,San Mateo County CCD,no,Senior Executive Assistant,141552,29661
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,South Orange County CCD,no,"Executive Assistant, Office of the Chancellor and Board Operations",143436,31225
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,State Center CCD,no,Executive Assistant to the Chancellor,111005,16559
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Ventura County CCD,no,Executive Assistant to the Chancellor Confidential,116208,23752
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,West Hills CCD,no,Executive Admin Assistant to the Chancellor,140503,21951
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,West Valley-Mission CCD,no,Executive Assistant to the Chancellor,128328,30240
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Yosemite CCD,yes,"Senior Executive Assistant, Office of the Chancellor",123300,29199
+21,ea,Exec Assistant to CEO,Directors & staff,Multi-college,Yuba CCD,no,Executive Assistant to the Chancellor & Board of Trustees,85282,28785
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Allan Hancock College,no,Executive Assistant to the Superintendent/ President & Board of Trustees,159394,9190
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Antelope Valley College,no,"Director, Board & Executive Services",140426,17500
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Barstow Community College,no,Exec Assistant to the Superintendent-President and Board of Trustees,122104,20500
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Butte College,no,Executive Assistant,103925,22905
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Cabrillo College,no,Exec. Assistant to the Superintendent/ President,107355,43713
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Cerritos College,no,Executive Assistant II,115596,25247
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Chaffey College,no,Executive Assistant II,134052,31670
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Citrus College,no,Exec Assistant to the Superintendent/President,119592,16827
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,College of Marin,no,Executive Assistant,102924,62052
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,College of the Canyons,no,Chief of Staff,162780,16903
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,College of the Desert,no,Executive Administrative Assistant to the Superintendent / President and the Board of Trustees,126776,20794
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,College of the Redwoods,no,Senior Executive Assistant to the President,142938,24500
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,College of the Sequoias,no,Executive Admin Assistant,136556,20385
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,College of the Siskiyous,no,"Executive Assistant II, Board & President",85649,23875
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Compton CCD,no,Executive Assistant to the President/CEO,82751,17000
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Copper Mountain College,no,Exec. Assistant to the Superintendent/ President,86947,27940
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Cuesta College,no,"Exec Assistant, Superintendent/ President and BOT",116508,12900
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,El Camino College,no,Executive Assistant to the Superintendent/President and Office Manager,129240,18125
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Feather River College,no,Admin Assistant,82980,16043
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Gavilan College,no,Executive Assistant to the Superintendent/ President,113381,28500
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Glendale CCD,no,Executive Assistant to the Superintendent/President and Board of Trustees,115056,51330
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Hartnell College,no,Executive Assistant to President and Board of Trustees,128464,49002
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Imperial Valley College,no,Exec Assistant to Superintendent/ President,109234,20853
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Lake Tahoe College,no,Executive Assistant to the Superintendent/ President,83276,22030
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Lassen College,no,Executive Assistant II,114579,22793
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Long Beach City College,no,Exec Assistant to Superintendent-President,103969,32562
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Mendocino College,no,Exec Assistant II-Supt/ President,97665,23100
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Merced College,no,Executive Assistant to Superintendent/President,103346,30271
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Monterey Peninsula College,no,Exec Assistant to the President,104436,36624
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Mt. San Antonio College,no,"Director, Office of the President/CEO and Board of Trustees",212676,29032
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Mt. San Jacinto College,no,"Director, Superintendent/ President's Office",161590,12365
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Napa Valley College,no,Chief of Staff to the Superintendent/President,121716,14789
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Ohlone Community College District,no,Executive Assistant to the President/Community,137472,18384
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Palo Verde College,no,Executive Assistant to the Superintendent/President,116864,25945
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Palomar College,no,Senior Executive Assistant to the Superintendent/President and Governing Board,162027,31246
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,College of the Redwoods,no,Assistant to the President,86840,15000
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Rio Hondo College,no,"Exec Coordinator, Office of the President and Board Services",138872,39233
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,San Joaquin Delta College,no,Executive Assistant to Superintendent/President,119040,
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Santa Barbara City College,no,Exec Assistant to the President - Board,107857,29147
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Santa Monica College,no,Admin Assistant IV- Confidential,104184,41231
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Santa Rosa Junior College,no,Executive Assistant,112692,33681
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Shasta College,no,Executive Assistant to the Superintendent/ President & Public Information Officer,100419,17044
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Sierra College,no,Executive Assistant to the President,105843,31692
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Solano Community College*,no,Executive Coordinator - Superintendent President,71826,25190
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Southwestern College,no,Executive Assistant to the Superintendent/ President,94626,22465
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Taft College,no,Executive Assistant to the Superintendent/ President,123407,22465
+21,ea,Exec Assistant to CEO,Directors & staff,Single-college,Victor Valley College,no,Executive Assistant to the Superintendent/President,122340,37558
