@@ -14,6 +14,7 @@
 body{margin:0;background:var(--color-bg)}
 .wrap{padding:28px 20px 48px;max-width:1100px;margin:0 auto}
 .yp .card .v{font-size:26px}
+.yp .filterbar{position:sticky;top:0;z-index:10}
 .src{font-family:var(--font-anthropic-sans);font-size:12px;color:var(--color-fg-muted);margin-top:28px}
 </style></head><body><div class="wrap"><p style="font-family:var(--font-anthropic-sans);font-size:13px;margin:0 0 18px"><a href="./" style="color:var(--color-fg-muted)">&larr; Back to the health benefits comparison</a></p>
 
@@ -28,7 +29,7 @@ window.__ROWS = [{"order":"1","pos":"chancellor","position":"Chancellor / CEO","
     draw(name, fn){ if (fn) draws[name] = fn; else run(name); },
     onData(fn){ fn(); }
   };
-  function run(name){ const fn = draws[name]; document.querySelectorAll('[data-draw="'+name+'"]').forEach(el => fn(el)); }
+  function run(name){ const fn = draws[name]; if (fn) document.querySelectorAll('[data-draw="'+name+'"]').forEach(el => fn(el)); }
   window.__dashRun = function(){
     calcs.forEach(([id,o]) => { store[id] = o.fn(...o.inputs.map(i => store[i])); });
     Object.keys(draws).forEach(run);
@@ -42,6 +43,12 @@ window.__ROWS = [{"order":"1","pos":"chancellor","position":"Chancellor / CEO","
 .yp h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
 .yp .lede{font-size:var(--cds-font-size-body);line-height:1.5;margin:0 0 var(--cds-gap-lg);max-width:60em}
 .yp .sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0 0 var(--cds-gap-md);line-height:1.45}
+.yp .filterbar{display:flex;flex-wrap:wrap;align-items:center;gap:var(--cds-gap-sm);padding:var(--cds-gap-sm) var(--cds-pad-lg);margin:0 0 var(--cds-gap-lg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);font-size:var(--cds-font-size-caption)}
+.yp .filterbar .lab{color:var(--color-fg-muted);margin-right:4px}
+.yp .seg{display:inline-flex;border:1px solid var(--color-border-line);border-radius:999px;overflow:hidden}
+.yp .seg button{font:inherit;border:0;background:transparent;color:var(--color-fg);padding:6px 14px;cursor:pointer}
+.yp .seg button+button{border-left:1px solid var(--color-border-line)}
+.yp .seg button.on{background:var(--color-fg);color:var(--color-bg)}
 .yp .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--cds-gap-md);margin-bottom:var(--cds-gap-xl)}
 .yp .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
 .yp .card .k{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin-bottom:var(--cds-gap-xs)}
@@ -63,7 +70,6 @@ window.__ROWS = [{"order":"1","pos":"chancellor","position":"Chancellor / CEO","
 .yp .axis path,.yp .axis line{stroke:var(--cds-chart-axis)}
 .yp .grid line{stroke:var(--cds-chart-grid)}
 .yp .rowlab{fill:var(--color-fg);font-size:12px}
-.yp .tierlab{fill:var(--color-fg-muted);font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
 .yp .ctl{display:flex;gap:var(--cds-gap-sm);align-items:center;flex-wrap:wrap;margin-bottom:var(--cds-gap-sm);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
 .yp .tablewrap{overflow-x:auto;border:1px solid var(--color-border-line);border-radius:var(--cds-radius)}
 .yp table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
@@ -78,71 +84,80 @@ window.__ROWS = [{"order":"1","pos":"chancellor","position":"Chancellor / CEO","
 
 <div class="yp">
   <h1 id="title">Yosemite CCD administrator pay vs. statewide peers</h1>
-  <p class="sub">ACCCA Salary Survey 2024-25 · maximum annual salary on each position's schedule · Yosemite compared with 22 other multi-college districts and about 47 single-college districts</p>
+  <p class="sub">ACCCA Salary Survey 2024-25 · maximum annual salary on each position's schedule · about 70 California community college districts responded (22 multi-college districts besides Yosemite, about 47 single-college districts)</p>
 
-  <p class="lede" id="takeaway">Yosemite's chancellor tops out at <b data-draw="t-chan" data-source="summary" data-field="y_salary" data-where="pos=chancellor">—</b>, which is <b data-draw="t-chanpct" data-source="summary" data-field="pct_multi" data-where="pos=chancellor">—</b> the multi-college median and ranks <b data-draw="t-chanrank" data-source="summary" data-field="multi_rank" data-where="pos=chancellor">—</b> of <span data-draw="t-chann" data-source="summary" data-field="multi_of" data-where="pos=chancellor">—</span> multi-college districts. The gap is widest at the top: the chancellor, vice chancellor and HR lead trail other multi-college districts by 15–22%, while deans and several directors sit close to the multi-college median and above single-college districts. In all, <b data-draw="t-below" data-source="counts" data-field="below_multi" data-row="0">—</b> of <span data-draw="t-total" data-source="counts" data-field="total" data-row="0">—</span> positions fall below the multi-college median.</p>
+  <div class="filterbar" id="filter">
+    <span class="lab">Compare Yosemite with:</span>
+    <div class="seg" role="group" aria-label="Comparison group">
+      <button type="button" class="on" data-grp="all" aria-pressed="true">All districts</button>
+      <button type="button" data-grp="multi" aria-pressed="false">Multi-college districts</button>
+      <button type="button" data-grp="single" aria-pressed="false">Single-college districts</button>
+    </div>
+  </div>
+
+  <p class="lede" id="takeaway">Yosemite's chancellor tops out at <b data-draw="t-chan" data-source="summary" data-field="y_salary" data-where="pos=chancellor">—</b>, which is <b data-draw="t-chanpct" data-source="summary" data-field="pct_all" data-where="pos=chancellor">—</b> the median of <span data-draw="grpname">—</span>, ranking <b data-draw="t-chanrank" data-source="summary" data-field="rank_all" data-where="pos=chancellor">—</b> of <span data-draw="t-chann" data-source="summary" data-field="of_all" data-where="pos=chancellor">—</span>. Across all positions, <b data-draw="t-below" data-source="counts" data-field="below_all" data-row="0">—</b> of Yosemite's <span data-draw="t-total" data-source="counts" data-field="total" data-row="0">—</span> administrative salaries fall below that group's median.</p>
 
   <div class="cards" id="cards">
     <div class="card" id="card-chan">
       <div class="k">Chancellor</div>
       <div class="v" data-draw="c-chan" data-source="summary" data-field="y_salary" data-where="pos=chancellor">—</div>
-      <div class="d"><b data-draw="c-chan-m" data-source="summary" data-field="pct_multi" data-where="pos=chancellor">—</b> the multi-college median (<span data-draw="c-chan-mm" data-source="summary" data-field="multi_median" data-where="pos=chancellor">—</span>), rank <span data-draw="c-chan-r" data-source="summary" data-field="multi_rank" data-where="pos=chancellor">—</span> of <span data-draw="c-chan-n" data-source="summary" data-field="multi_of" data-where="pos=chancellor">—</span><br><b data-draw="c-chan-s" data-source="summary" data-field="pct_single" data-where="pos=chancellor">—</b> the single-college CEO median (<span data-draw="c-chan-sm" data-source="summary" data-field="single_median" data-where="pos=chancellor">—</span>)</div>
+      <div class="d"><b data-draw="c-chan-m" data-source="summary" data-field="pct_all" data-where="pos=chancellor">—</b> the median (<span data-draw="c-chan-mm" data-source="summary" data-field="median_all" data-where="pos=chancellor">—</span>)<br>rank <span data-draw="c-chan-r" data-source="summary" data-field="rank_all" data-where="pos=chancellor">—</span> of <span data-draw="c-chan-n" data-source="summary" data-field="of_all" data-where="pos=chancellor">—</span></div>
     </div>
     <div class="card" id="card-pres">
       <div class="k">College presidents (MJC, Columbia)</div>
       <div class="v" data-draw="c-pres" data-source="summary" data-field="y_salary" data-where="pos=president">—</div>
-      <div class="d"><b data-draw="c-pres-m" data-source="summary" data-field="pct_multi" data-where="pos=president">—</b> the multi-college president median (<span data-draw="c-pres-mm" data-source="summary" data-field="multi_median" data-where="pos=president">—</span>), rank <span data-draw="c-pres-r" data-source="summary" data-field="multi_rank" data-where="pos=president">—</span> of <span data-draw="c-pres-n" data-source="summary" data-field="multi_of" data-where="pos=president">—</span><br><b data-draw="c-pres-s" data-source="summary" data-field="pct_single" data-where="pos=president">—</b> the single-college CEO median</div>
+      <div class="d"><b data-draw="c-pres-m" data-source="summary" data-field="pct_all" data-where="pos=president">—</b> the median (<span data-draw="c-pres-mm" data-source="summary" data-field="median_all" data-where="pos=president">—</span>)<br>rank <span data-draw="c-pres-r" data-source="summary" data-field="rank_all" data-where="pos=president">—</span> of <span data-draw="c-pres-n" data-source="summary" data-field="of_all" data-where="pos=president">—</span></div>
     </div>
     <div class="card" id="card-vc">
       <div class="k">Vice Chancellor, Admin Services</div>
       <div class="v" data-draw="c-vc" data-source="summary" data-field="y_salary" data-where="pos=vc_admin">—</div>
-      <div class="d"><b data-draw="c-vc-m" data-source="summary" data-field="pct_multi" data-where="pos=vc_admin">—</b> the multi-college median (<span data-draw="c-vc-mm" data-source="summary" data-field="multi_median" data-where="pos=vc_admin">—</span>), rank <span data-draw="c-vc-r" data-source="summary" data-field="multi_rank" data-where="pos=vc_admin">—</span> of <span data-draw="c-vc-n" data-source="summary" data-field="multi_of" data-where="pos=vc_admin">—</span></div>
+      <div class="d"><b data-draw="c-vc-m" data-source="summary" data-field="pct_all" data-where="pos=vc_admin">—</b> the median (<span data-draw="c-vc-mm" data-source="summary" data-field="median_all" data-where="pos=vc_admin">—</span>)<br>rank <span data-draw="c-vc-r" data-source="summary" data-field="rank_all" data-where="pos=vc_admin">—</span> of <span data-draw="c-vc-n" data-source="summary" data-field="of_all" data-where="pos=vc_admin">—</span></div>
     </div>
     <div class="card" id="card-dean">
       <div class="k">Instructional dean</div>
       <div class="v" data-draw="c-dean" data-source="summary" data-field="y_salary" data-where="pos=dean_instr">—</div>
-      <div class="d"><b data-draw="c-dean-m" data-source="summary" data-field="pct_multi" data-where="pos=dean_instr">—</b> the multi-college median (<span data-draw="c-dean-mm" data-source="summary" data-field="multi_median" data-where="pos=dean_instr">—</span>)<br><b data-draw="c-dean-s" data-source="summary" data-field="pct_single" data-where="pos=dean_instr">—</b> the single-college median (<span data-draw="c-dean-sm" data-source="summary" data-field="single_median" data-where="pos=dean_instr">—</span>)</div>
+      <div class="d"><b data-draw="c-dean-m" data-source="summary" data-field="pct_all" data-where="pos=dean_instr">—</b> the median (<span data-draw="c-dean-mm" data-source="summary" data-field="median_all" data-where="pos=dean_instr">—</span>)<br>rank <span data-draw="c-dean-r" data-source="summary" data-field="rank_all" data-where="pos=dean_instr">—</span> of <span data-draw="c-dean-n" data-source="summary" data-field="of_all" data-where="pos=dean_instr">—</span></div>
     </div>
   </div>
 
   <section id="gap-section">
     <h2 id="gap-title">How far Yosemite sits above or below the median, by position</h2>
-    <p class="sub">Percent difference between Yosemite's maximum salary and the median of each peer group. Bars left of zero mean Yosemite pays less.</p>
-    <div class="legend" id="gap-legend"><span><i class="sw sw-multi"></i>vs. multi-college median</span><span><i class="sw sw-single"></i>vs. single-college median</span></div>
+    <p class="sub">Percent difference between Yosemite's maximum salary and the median of the selected group. Bars left of zero mean Yosemite pays less.</p>
     <div class="chartbox" id="gap-chart" data-draw="gap" data-source="summary" style="min-height:640px"></div>
   </section>
 
   <section id="strip-section">
     <h2 id="strip-title">Every district's salary, with Yosemite highlighted</h2>
-    <p class="sub">Each dot is one district's maximum salary for that position. Top row of dots: multi-college districts. Bottom row: single-college districts. Point at a dot to see the district.</p>
-    <div class="legend" id="strip-legend"><span><i class="sw sw-multi"></i>Multi-college district</span><span><i class="sw sw-single"></i>Single-college district</span><span><i class="sw med"></i>Group median</span><span><i class="sw y"></i>Yosemite CCD</span></div>
+    <p class="sub">Each dot is one district's maximum salary for that position. With all districts selected, multi-college districts are the upper row of dots and single-college districts the lower row. Point at a dot to see the district.</p>
+    <div class="legend" id="strip-legend"><span><i class="sw sw-multi"></i>Multi-college district</span><span><i class="sw sw-single"></i>Single-college district</span><span><i class="sw med"></i>Median of selected group</span><span><i class="sw y"></i>Yosemite CCD</span></div>
     <div class="chartbox" id="strip-chart" data-draw="strip" data-source="salaries" style="min-height:900px"></div>
   </section>
 
   <section id="detail-section">
     <h2 id="detail-title">One position, ranked</h2>
-    <div class="ctl"><label for="pos-select">Position</label><select id="pos-select" class="dash-select" data-draw="possel" aria-label="Position" data-source="summary"></select>
-      <label for="grp-select">Districts</label>
-      <select id="grp-select" class="dash-select" aria-label="District group"><option value="all">Multi- and single-college</option><option value="Multi-college">Multi-college only</option><option value="Single-college">Single-college only</option></select></div>
+    <div class="ctl"><label for="pos-select">Position</label><select id="pos-select" class="dash-select" data-draw="possel" aria-label="Position" data-source="summary"></select></div>
     <div class="legend" id="detail-legend"><span><i class="sw sw-multi"></i>Multi-college</span><span><i class="sw sw-single"></i>Single-college</span><span><i class="sw y"></i>Yosemite CCD</span></div>
     <div class="chartbox" id="detail-chart" data-draw="detail" data-source="salaries" style="min-height:400px"></div>
   </section>
 
   <section id="table-section">
     <h2 id="table-title">All positions</h2>
-    <p class="sub">Rank 1 = highest-paid. Multi-college rank is among the 22 other multi-college districts plus Yosemite; single-college rank places Yosemite among single-college districts.</p>
+    <p class="sub">Rank 1 = highest-paid. Each rank places Yosemite among the districts in the selected group.</p>
     <div class="tablewrap">
       <table id="summary-table" data-source="summary" data-row-key="pos">
         <thead><tr>
           <th data-field="position">Position</th>
           <th data-field="y_title">Yosemite title</th>
           <th data-field="y_salary">Yosemite</th>
-          <th data-field="multi_median">Multi median</th>
-          <th data-field="pct_multi">vs. multi</th>
-          <th data-field="multi_rank">Multi rank</th>
-          <th data-field="single_median">Single median</th>
-          <th data-field="pct_single">vs. single</th>
-          <th data-field="single_rank">Single rank</th>
+          <th data-field="median_all" class="g-all">Median, all</th>
+          <th data-field="pct_all" class="g-all">vs. all</th>
+          <th data-field="rank_all" class="g-all">Rank, all</th>
+          <th data-field="median_multi" class="g-multi" hidden>Median, multi</th>
+          <th data-field="pct_multi" class="g-multi" hidden>vs. multi</th>
+          <th data-field="rank_multi" class="g-multi" hidden>Rank, multi</th>
+          <th data-field="median_single" class="g-single" hidden>Median, single</th>
+          <th data-field="pct_single" class="g-single" hidden>vs. single</th>
+          <th data-field="rank_single" class="g-single" hidden>Rank, single</th>
         </tr></thead>
         <tbody data-draw="tbody"></tbody>
       </table>
@@ -151,16 +166,16 @@ window.__ROWS = [{"order":"1","pos":"chancellor","position":"Chancellor / CEO","
 
   <section id="benefits-section">
     <h2 id="benefits-title">Benefits package</h2>
-    <p class="lede">Yosemite reports a benefits package worth <b data-draw="b-y" data-source="benefits" data-field="yosemite" data-row="0">—</b> a year for its administrators, against a median of <b data-draw="b-m" data-source="benefits" data-field="multi_median" data-row="0">—</b> among multi-college districts and <b data-draw="b-s" data-source="benefits" data-field="single_median" data-row="0">—</b> among single-college districts (chief executive packages). Districts count different things in this figure, so treat it as rough.</p>
+    <p class="lede">Yosemite reports a benefits package worth <b data-draw="b-y" data-source="benefits" data-field="yosemite" data-row="0">—</b> a year for its administrators. The median chief-executive package is <b data-draw="b-a" data-source="benefits" data-field="all_median" data-row="0">—</b> across all districts, <b data-draw="b-m" data-source="benefits" data-field="multi_median" data-row="0">—</b> among multi-college districts and <b data-draw="b-s" data-source="benefits" data-field="single_median" data-row="0">—</b> among single-college districts. Districts count different things in this figure, so treat it as rough.</p>
   </section>
 
   <details id="notes">
     <summary>How this comparison was built</summary>
     <ul>
       <li><b>Salary</b> is ACCCA's "Maximum Annual Salary": the top of each position's schedule, before doctorate stipends and longevity pay. It is not what a given person is paid today.</li>
-      <li><b>Peer groups.</b> Multi-college districts are compared position for position with the same ACCCA position. Single-college districts have no chancellor or college president, so their CEO (superintendent/president) is the comparison for both Yosemite's chancellor and its presidents, and their one VP of business is the comparison for both Yosemite's district vice chancellor and its college VP of administrative services.</li>
+      <li><b>Peer groups.</b> Multi-college districts are compared position for position with the same ACCCA position. Single-college districts have no chancellor or college president, so their CEO (superintendent/president) is the comparison for both Yosemite's chancellor and its presidents, and their one VP of business is the comparison for both Yosemite's district vice chancellor and its college VP of administrative services. "All districts" pools both groups on that basis.</li>
       <li><b>Titles differ.</b> ACCCA asks districts to report the position that fits each role. Yosemite reported, for example, its Dean of Enrollment Services as the admissions and records lead and its Executive Director of the MJC Foundation as the advancement officer. Hover a dot or see the table for each title.</li>
-      <li><b>Missing districts.</b> Not every district answered every position; counts are shown in the table. Survey summary rows (minimum, median, mean, maximum) were removed before comparing.</li>
+      <li><b>Missing districts.</b> Not every district answered every position; the "of" in each rank shows how many did. Survey summary rows (minimum, median, mean, maximum) were removed before comparing.</li>
       <li><b>Yosemite's longevity.</b> Yosemite reports 40 years to its maximum longevity step, so longevity adds little at realistic tenure; its doctorate stipend adds about $2,800.</li>
     </ul>
   </details>
@@ -171,107 +186,112 @@ const fmtK = (v) => v == null || isNaN(v) ? '—' : '$' + Math.round(v / 1000) +
 const fmtD = d3.format('$,.0f');
 const fmtPct = (v) => v == null || isNaN(v) ? '—' : (v > 0 ? '+' : '') + d3.format('.0%')(v);
 const pctWords = (v) => v == null || isNaN(v) ? '—' : d3.format('.0%')(Math.abs(v)) + (v < 0 ? ' below' : ' above');
-window.YP = {fmtK, fmtD, fmtPct, pctWords, pos: 'chancellor', grp: 'all'};
+const GRPNAME = {all: 'all responding districts', multi: 'multi-college districts', single: 'single-college districts'};
+window.YP = {fmtK, fmtD, fmtPct, pctWords, GRPNAME, pos: 'chancellor', grp: 'all', names: []};
 
-const median = (a) => d3.median(a);
 dash.calc('summary', {
   title: 'Yosemite vs. peer medians, by position',
-  description: 'For each position: Yosemite\'s maximum salary, the median of other multi-college districts and of single-college districts, the percent difference, and Yosemite\'s rank in each group (1 = highest).',
+  description: 'For each position: Yosemite\'s maximum salary; the median of all other districts, of other multi-college districts and of single-college districts; the percent difference; and Yosemite\'s rank in each group (1 = highest).',
   inputs: ['salaries'],
   fn: (salaries) => {
     const rows = salaries.map((r) => ({...r, salary: +r.salary, order: +r.order}));
-    const byPos = d3.groups(rows, (r) => r.pos);
-    return byPos.map(([pos, rs]) => {
+    return d3.groups(rows, (r) => r.pos).map(([pos, rs]) => {
       const y = rs.find((r) => r.yosemite === 'yes');
-      const multi = rs.filter((r) => r.group === 'Multi-college' && r.yosemite !== 'yes').map((r) => r.salary);
-      const single = rs.filter((r) => r.group === 'Single-college').map((r) => r.salary);
       const ys = y ? y.salary : null;
-      const mm = median(multi), sm = median(single);
-      return {
-        pos, order: rs[0].order, position: rs[0].position, tier: rs[0].tier,
-        y_title: y ? y.title : '', y_salary: ys,
-        multi_median: Math.round(mm), pct_multi: ys == null ? null : Math.round((ys / mm - 1) * 1000) / 1000,
-        multi_rank: ys == null ? null : 1 + multi.filter((s) => s > ys).length, multi_of: multi.length + 1,
-        single_median: Math.round(sm), pct_single: ys == null ? null : Math.round((ys / sm - 1) * 1000) / 1000,
-        single_rank: ys == null ? null : 1 + single.filter((s) => s > ys).length, single_of: single.length + 1,
+      const peers = {
+        all: rs.filter((r) => r.yosemite !== 'yes').map((r) => r.salary),
+        multi: rs.filter((r) => r.group === 'Multi-college' && r.yosemite !== 'yes').map((r) => r.salary),
+        single: rs.filter((r) => r.group === 'Single-college').map((r) => r.salary),
       };
+      const out = {pos, order: rs[0].order, position: rs[0].position, y_title: y ? y.title : '', y_salary: ys};
+      Object.entries(peers).forEach(([g, a]) => {
+        const med = d3.median(a);
+        out['median_' + g] = Math.round(med);
+        out['pct_' + g] = ys == null ? null : Math.round((ys / med - 1) * 1000) / 1000;
+        out['rank_' + g] = ys == null ? null : 1 + a.filter((s) => s > ys).length;
+        out['of_' + g] = a.length + 1;
+      });
+      return out;
     }).sort((a, b) => a.order - b.order);
   },
 });
 
 dash.calc('counts', {
-  title: 'Positions above and below peer medians',
-  description: 'How many of Yosemite\'s positions are paid below or above each peer group\'s median.',
+  title: 'Positions below peer medians',
+  description: 'How many of Yosemite\'s positions are paid below the median of each comparison group.',
   inputs: ['summary'],
   fn: (summary) => [{
     total: summary.length,
+    below_all: summary.filter((r) => r.pct_all < 0).length,
     below_multi: summary.filter((r) => r.pct_multi < 0).length,
-    above_multi: summary.filter((r) => r.pct_multi >= 0).length,
     below_single: summary.filter((r) => r.pct_single < 0).length,
   }],
 });
 
 dash.calc('benefits', {
   title: 'Benefits package value, chief executive',
-  description: 'Reported total value of the benefits package for the chief executive position: Yosemite and the median of each peer group.',
+  description: 'Reported total value of the benefits package for the chief executive position: Yosemite and the median of each comparison group.',
   inputs: ['salaries'],
   fn: (salaries) => {
     const r = salaries.filter((x) => x.pos === 'chancellor' && x.benefits != null && x.benefits !== '' && +x.benefits > 0);
     const y = r.find((x) => x.yosemite === 'yes');
+    const med = (a) => Math.round(d3.median(a, (x) => +x.benefits));
     return [{
       yosemite: y ? +y.benefits : null,
-      multi_median: Math.round(d3.median(r.filter((x) => x.group === 'Multi-college' && x.yosemite !== 'yes'), (x) => +x.benefits)),
-      single_median: Math.round(d3.median(r.filter((x) => x.group === 'Single-college'), (x) => +x.benefits)),
+      all_median: med(r.filter((x) => x.yosemite !== 'yes')),
+      multi_median: med(r.filter((x) => x.group === 'Multi-college' && x.yosemite !== 'yes')),
+      single_median: med(r.filter((x) => x.group === 'Single-college')),
     }];
   },
 });
 </script>
 
 <script>
-// legend swatch colors (style only)
 document.querySelectorAll('.yp .sw-multi').forEach((e) => { e.style.background = dash.colors[0]; });
 document.querySelectorAll('.yp .sw-single').forEach((e) => { e.style.background = dash.colors[1]; });
 
+function reg(name, fn) { YP.names.push(name); dash.draw(name, fn); }
 function sumRow(pos) {
   const s = dash.data('summary');
   if (s.status !== 'ok' || !s.data) return null;
   return s.data.find((r) => r.pos === pos) || null;
 }
+// f may contain {g}, replaced by the selected group
 function textDraw(name, pos, f, kind) {
-  dash.draw(name, (el) => {
+  reg(name, (el) => {
+    const field = f.replace('{g}', YP.grp);
+    el.dataset.field = field;
     const r = sumRow(pos);
-    const st = dash.data('summary').status;
-    if (st !== 'loading') el.classList.remove('dash-skeleton');
-    if (!r) { el.textContent = '—'; return; }
-    const v = r[f];
     el.classList.remove('neg', 'pos');
+    if (!r) { el.textContent = '—'; return; }
+    const v = r[field];
     if (kind === 'K') el.textContent = YP.fmtK(v);
     else if (kind === 'D') el.textContent = YP.fmtD(v);
     else if (kind === 'W') { el.textContent = YP.pctWords(v); el.classList.add(v < 0 ? 'neg' : 'pos'); }
     else el.textContent = v == null ? '—' : String(v);
   });
 }
+reg('grpname', (el) => { el.textContent = YP.GRPNAME[YP.grp]; });
 textDraw('t-chan', 'chancellor', 'y_salary', 'D');
-textDraw('t-chanpct', 'chancellor', 'pct_multi', 'W');
-textDraw('t-chanrank', 'chancellor', 'multi_rank');
-textDraw('t-chann', 'chancellor', 'multi_of');
+textDraw('t-chanpct', 'chancellor', 'pct_{g}', 'W');
+textDraw('t-chanrank', 'chancellor', 'rank_{g}');
+textDraw('t-chann', 'chancellor', 'of_{g}');
 [['chan', 'chancellor'], ['pres', 'president'], ['vc', 'vc_admin'], ['dean', 'dean_instr']].forEach(([k, pos]) => {
   textDraw('c-' + k, pos, 'y_salary', 'D');
-  textDraw('c-' + k + '-m', pos, 'pct_multi', 'W');
-  textDraw('c-' + k + '-mm', pos, 'multi_median', 'K');
-  textDraw('c-' + k + '-r', pos, 'multi_rank');
-  textDraw('c-' + k + '-n', pos, 'multi_of');
-  textDraw('c-' + k + '-s', pos, 'pct_single', 'W');
-  textDraw('c-' + k + '-sm', pos, 'single_median', 'K');
+  textDraw('c-' + k + '-m', pos, 'pct_{g}', 'W');
+  textDraw('c-' + k + '-mm', pos, 'median_{g}', 'K');
+  textDraw('c-' + k + '-r', pos, 'rank_{g}');
+  textDraw('c-' + k + '-n', pos, 'of_{g}');
 });
-['below_multi', 'total'].forEach((f) => {
-  dash.draw(f === 'total' ? 't-total' : 't-below', (el) => {
-    const c = dash.data('counts');
-    if (c.status !== 'loading') el.classList.remove('dash-skeleton');
-    el.textContent = c.status === 'ok' && c.data && c.data[0] ? String(c.data[0][f]) : '—';
-  });
+reg('t-below', (el) => {
+  const c = dash.data('counts'); const f = 'below_' + YP.grp; el.dataset.field = f;
+  el.textContent = c.status === 'ok' && c.data && c.data[0] ? String(c.data[0][f]) : '—';
 });
-[['b-y', 'yosemite'], ['b-m', 'multi_median'], ['b-s', 'single_median']].forEach(([n, f]) => {
+reg('t-total', (el) => {
+  const c = dash.data('counts');
+  el.textContent = c.status === 'ok' && c.data && c.data[0] ? String(c.data[0].total) : '—';
+});
+[['b-y', 'yosemite'], ['b-a', 'all_median'], ['b-m', 'multi_median'], ['b-s', 'single_median']].forEach(([n, f]) => {
   dash.draw(n, (el) => {
     const b = dash.data('benefits');
     el.textContent = b.status === 'ok' && b.data && b.data[0] ? YP.fmtD(b.data[0][f]) : '—';
@@ -293,30 +313,32 @@ function tipFor(box) {
     hide() { t.hidden = true; },
   };
 }
-function failMsg(el, st, what) {
+function failMsg(el, st) {
   el.replaceChildren();
   const p = document.createElement('p'); p.className = 'sub';
-  p.textContent = st === 'error' ? 'The salary data could not be loaded for ' + what + '.' : '—';
+  p.textContent = st === 'error' ? 'The salary data could not be loaded for this chart.' : '—';
   el.appendChild(p);
 }
+const grpOk = (r) => YP.grp === 'all' || r.yosemite === 'yes' || (YP.grp === 'multi' ? r.group === 'Multi-college' : r.group === 'Single-college');
+const grpColor = () => YP.grp === 'single' ? dash.colors[1] : dash.colors[0];
 
-// Diverging gap chart
-dash.draw('gap', (el) => {
+// Diverging gap chart: one bar per position for the selected group
+reg('gap', (el) => {
   const s = dash.data('summary');
-  if (s.status !== 'ok' || !s.data) { failMsg(el, s.status, 'this chart'); return; }
+  if (s.status !== 'ok' || !s.data) { failMsg(el, s.status); return; }
   el.replaceChildren();
+  const f = 'pct_' + YP.grp, mf = 'median_' + YP.grp;
   const data = s.data;
   const W = el.clientWidth || 600;
   const labW = Math.min(230, Math.max(130, W * 0.32));
   const m = {t: 24, r: 44, b: 10, l: labW};
-  const rowH = 28, H = m.t + m.b + data.length * rowH;
-  const ext = d3.max(data, (d) => Math.max(Math.abs(d.pct_multi || 0), Math.abs(d.pct_single || 0)));
+  const rowH = 26, H = m.t + m.b + data.length * rowH;
+  const ext = d3.max(s.data, (d) => Math.max(Math.abs(d.pct_all || 0), Math.abs(d.pct_multi || 0), Math.abs(d.pct_single || 0)));
   const x = d3.scaleLinear().domain([-ext * 1.05, ext * 1.05]).range([m.l, W - m.r]).nice();
-  const y = d3.scaleBand().domain(data.map((d) => d.pos)).range([m.t, H - m.b]).padding(0.2);
+  const y = d3.scaleBand().domain(data.map((d) => d.pos)).range([m.t, H - m.b]).padding(0.25);
   const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
-    .attr('aria-label', 'Percent difference between Yosemite and peer-group median salary for each administrative position');
-  svg.append('g').attr('class', 'grid').selectAll('line').data(x.ticks(6)).join('line')
-    .attr('x1', x).attr('x2', x).attr('y1', m.t).attr('y2', H - m.b);
+    .attr('aria-label', 'Percent difference between Yosemite and the median salary of ' + YP.GRPNAME[YP.grp] + ' for each administrative position');
+  svg.append('g').attr('class', 'grid').selectAll('line').data(x.ticks(6)).join('line').attr('x1', x).attr('x2', x).attr('y1', m.t).attr('y2', H - m.b);
   svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${m.t})`)
     .call(d3.axisTop(x).ticks(Math.max(3, Math.floor(W / 110))).tickFormat(d3.format('+.0%')).tickSizeOuter(0));
   svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)');
@@ -327,51 +349,48 @@ dash.draw('gap', (el) => {
       const t = d3.select(this); let s = t.text();
       while (this.getComputedTextLength() > labW - 14 && s.length > 4) { s = s.slice(0, -2); t.text(s + '…'); }
     });
-  const bh = y.bandwidth() / 2;
-  [['pct_multi', 0, 'multi-college median'], ['pct_single', 1, 'single-college median']].forEach(([f, i, lab]) => {
-    g.append('rect').attr('y', i * bh).attr('height', bh - 1)
-      .attr('x', (d) => x(Math.min(0, d[f]))).attr('width', (d) => Math.abs(x(d[f]) - x(0)))
-      .style('fill', dash.colors[i])
-      .on('pointermove', (ev, d) => tip.show(ev, [d.position + ' — ' + YP.fmtD(d.y_salary), YP.pctWords(d[f]) + ' the ' + lab + ' (' + YP.fmtD(i ? d.single_median : d.multi_median) + ')']))
-      .on('pointerleave', () => tip.hide());
-  });
-  g.append('text').attr('x', (d) => x(d.pct_multi) + (d.pct_multi < 0 ? -4 : 4)).attr('y', bh / 2).attr('dy', '0.35em')
-    .attr('text-anchor', (d) => d.pct_multi < 0 ? 'end' : 'start').style('font-size', '10px').style('fill', 'var(--cds-text-secondary)')
-    .text((d) => YP.fmtPct(d.pct_multi));
+  g.append('rect').attr('height', y.bandwidth())
+    .attr('x', (d) => x(Math.min(0, d[f]))).attr('width', (d) => Math.abs(x(d[f]) - x(0)))
+    .style('fill', (d) => d[f] < 0 ? grpColor() : 'var(--color-ok)').style('fill-opacity', (d) => d[f] < 0 ? 1 : 0.75)
+    .on('pointermove', (ev, d) => tip.show(ev, [d.position + ' — ' + YP.fmtD(d.y_salary), YP.pctWords(d[f]) + ' the median of ' + YP.GRPNAME[YP.grp] + ' (' + YP.fmtD(d[mf]) + ')', 'Rank ' + d['rank_' + YP.grp] + ' of ' + d['of_' + YP.grp]]))
+    .on('pointerleave', () => tip.hide());
+  g.append('text').attr('x', (d) => x(d[f]) + (d[f] < 0 ? -4 : 4)).attr('y', y.bandwidth() / 2).attr('dy', '0.35em')
+    .attr('text-anchor', (d) => d[f] < 0 ? 'end' : 'start').style('font-size', '11px').style('fill', 'var(--cds-text-secondary)')
+    .text((d) => YP.fmtPct(d[f]));
 });
 
 // Strip plot
-dash.draw('strip', (el) => {
+reg('strip', (el) => {
   const s = dash.data('salaries'), sm = dash.data('summary');
-  if (s.status !== 'ok' || sm.status !== 'ok' || !sm.data) { failMsg(el, s.status === 'error' ? 'error' : sm.status, 'this chart'); return; }
+  if (s.status !== 'ok' || sm.status !== 'ok' || !sm.data) { failMsg(el, s.status === 'error' ? 'error' : sm.status); return; }
   el.replaceChildren();
   const rows = s.data.map((r) => ({...r, salary: +r.salary}));
   const summ = sm.data;
   const W = el.clientWidth || 600;
   const m = {t: 26, r: 16, b: 26, l: 12};
-  const rowH = 46;
-  const H = m.t + m.b + summ.length * rowH;
+  const rowH = 46, H = m.t + m.b + summ.length * rowH;
   const x = d3.scaleLinear().domain([d3.min(rows, (r) => r.salary) * 0.97, d3.max(rows, (r) => r.salary) * 1.02]).range([m.l, W - m.r]).nice();
   const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
-    .attr('aria-label', 'Dot plot of every district\'s maximum salary by position, with Yosemite CCD highlighted');
+    .attr('aria-label', 'Dot plot of each district\'s maximum salary by position, with Yosemite CCD highlighted');
   const nt = Math.max(3, Math.floor(W / 90));
   svg.append('g').attr('class', 'grid').selectAll('line').data(x.ticks(nt)).join('line').attr('x1', x).attr('x2', x).attr('y1', m.t).attr('y2', H - m.b);
   svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${m.t})`).call(d3.axisTop(x).ticks(nt).tickFormat(YP.fmtK).tickSizeOuter(0));
   svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(nt).tickFormat(YP.fmtK).tickSizeOuter(0));
   const tip = tipFor(el);
-  const yOf = (i) => m.t + i * rowH;
+  const lanes = YP.grp === 'all' ? [['Multi-college', 24, 0], ['Single-college', 36, 1]] : YP.grp === 'multi' ? [['Multi-college', 30, 0]] : [['Single-college', 30, 1]];
   summ.forEach((sr, i) => {
-    const g = svg.append('g').attr('transform', `translate(0,${yOf(i)})`);
-    g.append('text').attr('class', 'rowlab').attr('x', m.l).attr('y', 13).text(sr.position + ' — Yosemite ' + YP.fmtK(sr.y_salary) + ' (' + YP.fmtPct(sr.pct_multi) + ' vs. multi)');
+    const g = svg.append('g').attr('transform', `translate(0,${m.t + i * rowH})`);
+    g.append('text').attr('class', 'rowlab').attr('x', m.l).attr('y', 13).text(sr.position + ' — Yosemite ' + YP.fmtK(sr.y_salary) + ' (' + YP.fmtPct(sr['pct_' + YP.grp]) + ' vs. median)');
     const pr = rows.filter((r) => r.pos === sr.pos);
-    [['Multi-college', 24, 0, sr.multi_median], ['Single-college', 36, 1, sr.single_median]].forEach(([grp, cy, ci, med]) => {
+    lanes.forEach(([grp, cy, ci]) => {
       g.selectAll(null).data(pr.filter((r) => r.group === grp && r.yosemite !== 'yes')).join('circle')
         .attr('cx', (r) => x(r.salary)).attr('cy', cy).attr('r', 3.6)
         .style('fill', dash.colors[ci]).style('fill-opacity', 0.55)
         .on('pointermove', (ev, r) => tip.show(ev, [r.district, r.title, YP.fmtD(r.salary)]))
         .on('pointerleave', () => tip.hide());
-      g.append('line').attr('x1', x(med)).attr('x2', x(med)).attr('y1', cy - 6).attr('y2', cy + 6).style('stroke', 'var(--color-fg-muted)').style('stroke-width', 2);
     });
+    const med = sr['median_' + YP.grp];
+    g.append('line').attr('x1', x(med)).attr('x2', x(med)).attr('y1', 17).attr('y2', 43).style('stroke', 'var(--color-fg-muted)').style('stroke-width', 2);
     const yr = pr.find((r) => r.yosemite === 'yes');
     if (yr) {
       g.append('circle').attr('cx', x(yr.salary)).attr('cy', 30).attr('r', 6.5).style('fill', 'var(--color-fg)').style('stroke', 'var(--color-bg)').style('stroke-width', 2)
@@ -391,17 +410,16 @@ dash.draw('possel', (sel) => {
 });
 
 // Ranked detail
-dash.draw('detail', (el) => {
+reg('detail', (el) => {
   const s = dash.data('salaries');
-  if (s.status !== 'ok') { failMsg(el, s.status, 'this chart'); return; }
+  if (s.status !== 'ok') { failMsg(el, s.status); return; }
   el.replaceChildren();
-  let rows = s.data.filter((r) => r.pos === YP.pos).map((r) => ({...r, salary: +r.salary}));
-  if (YP.grp !== 'all') rows = rows.filter((r) => r.group === YP.grp || r.yosemite === 'yes');
+  const rows = s.data.filter((r) => r.pos === YP.pos).map((r) => ({...r, salary: +r.salary})).filter(grpOk);
   rows.sort((a, b) => b.salary - a.salary);
   const W = el.clientWidth || 600;
   const labW = Math.min(210, Math.max(110, W * 0.3));
   const m = {t: 24, r: 56, b: 8, l: labW};
-  const bh = 15, H = m.t + m.b + rows.length * bh;
+  const H = m.t + m.b + rows.length * 15;
   const x = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.salary)]).range([m.l, W - m.r]).nice();
   const y = d3.scaleBand().domain(rows.map((r, i) => i)).range([m.t, H - m.b]).padding(0.18);
   const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
@@ -425,29 +443,43 @@ dash.draw('detail', (el) => {
   g.filter((r) => r.yosemite === 'yes').append('text').attr('x', (r) => x(r.salary) + 4).attr('y', y.bandwidth() / 2).attr('dy', '0.35em')
     .style('font-size', '11px').style('font-weight', 700).style('fill', 'var(--color-fg)').text((r) => YP.fmtK(r.salary));
 });
-document.querySelectorAll('#grp-select').forEach((sel) => {
-  sel.addEventListener('change', () => { YP.grp = sel.value; dash.draw('detail'); });
-});
 
 // Table
-dash.draw('tbody', (tb) => {
+reg('tbody', (tb) => {
   const s = dash.data('summary');
   tb.replaceChildren();
   if (s.status !== 'ok' || !s.data) {
-    if (s.status === 'error') { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 9; td.textContent = 'The salary data could not be loaded.'; }
+    if (s.status === 'error') { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 12; td.textContent = 'The salary data could not be loaded.'; }
     return;
   }
   s.data.forEach((r) => {
     const tr = tb.insertRow();
     tr.dataset.key = r.pos;
-    const cells = [r.position, r.y_title, YP.fmtD(r.y_salary), YP.fmtD(r.multi_median), YP.fmtPct(r.pct_multi), r.multi_rank + ' of ' + r.multi_of, YP.fmtD(r.single_median), YP.fmtPct(r.pct_single), r.single_rank + ' of ' + r.single_of];
-    cells.forEach((c, i) => {
+    const cells = [[r.position], [r.y_title], [YP.fmtD(r.y_salary)]];
+    ['all', 'multi', 'single'].forEach((g) => {
+      cells.push([YP.fmtD(r['median_' + g]), g]);
+      cells.push([YP.fmtPct(r['pct_' + g]), g, r['pct_' + g] < 0 ? 'neg' : 'pos']);
+      cells.push([r['rank_' + g] + ' of ' + r['of_' + g], g]);
+    });
+    cells.forEach(([c, g, cls]) => {
       const td = tr.insertCell(); td.textContent = c;
-      if (i === 4) td.className = r.pct_multi < 0 ? 'neg' : 'pos';
-      if (i === 7) td.className = r.pct_single < 0 ? 'neg' : 'pos';
+      if (cls) td.className = cls;
+      if (g) td.hidden = g !== YP.grp;
     });
   });
 });
+
+// Group filter (outside drawings: only listens and sets class / hidden / aria)
+function applyGroup(g) {
+  YP.grp = g;
+  document.querySelectorAll('.yp .seg button').forEach((b) => {
+    const on = b.dataset.grp === g;
+    b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+  ['all', 'multi', 'single'].forEach((k) => document.querySelectorAll('.yp th.g-' + k).forEach((th) => { th.hidden = k !== g; }));
+  YP.names.forEach((n) => dash.draw(n));
+}
+document.querySelectorAll('.yp .seg button').forEach((b) => b.addEventListener('click', () => applyGroup(b.dataset.grp)));
 </script>
 <p class="src">Source: Association of California Community College Administrators (ACCCA) Salary Survey 2024-25, single- and multi-college district files (accca.org/benefits/accca-salary-survey). Compiled December 2026.</p>
 </div><script>window.__dashRun();</script></body></html>
